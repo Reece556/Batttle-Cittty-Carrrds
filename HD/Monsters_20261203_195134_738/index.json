@@ -1,0 +1,5922 @@
+{
+    "version": 1,
+    "pcFiles": [
+        "pc-0000.bin",
+        "pc-0001.bin",
+        "pc-0002.bin",
+        "pc-0003.bin",
+        "pc-0004.bin",
+        "pc-0005.bin",
+        "pc-0006.bin",
+        "pc-0007.bin",
+        "pc-0008.bin",
+        "pc-0009.bin",
+        "pc-0010.bin",
+        "pc-0011.bin",
+        "pc-0012.bin",
+        "pc-0013.bin",
+        "pc-0014.bin",
+        "pc-0015.bin",
+        "pc-0016.bin",
+        "pc-0017.bin",
+        "pc-0018.bin",
+        "pc-0019.bin",
+        "pc-0020.bin",
+        "pc-0021.bin",
+        "pc-0022.bin",
+        "pc-0023.bin",
+        "pc-0024.bin",
+        "pc-0025.bin",
+        "pc-0026.bin",
+        "pc-0027.bin",
+        "pc-0028.bin",
+        "pc-0029.bin",
+        "pc-0030.bin",
+        "pc-0031.bin",
+        "pc-0032.bin",
+        "pc-0033.bin",
+        "pc-0034.bin",
+        "pc-0035.bin",
+        "pc-0036.bin",
+        "pc-0037.bin",
+        "pc-0038.bin",
+        "pc-0039.bin",
+        "pc-0040.bin",
+        "pc-0041.bin",
+        "pc-0042.bin",
+        "pc-0043.bin",
+        "pc-0044.bin",
+        "pc-0045.bin",
+        "pc-0046.bin",
+        "pc-0047.bin",
+        "pc-0048.bin",
+        "pc-0049.bin",
+        "pc-0050.bin",
+        "pc-0051.bin",
+        "pc-0052.bin",
+        "pc-0053.bin"
+    ],
+    "mobileFiles": [
+        "mobile-0000.bin",
+        "mobile-0001.bin",
+        "mobile-0002.bin",
+        "mobile-0003.bin",
+        "mobile-0004.bin",
+        "mobile-0005.bin",
+        "mobile-0006.bin",
+        "mobile-0007.bin",
+        "mobile-0008.bin",
+        "mobile-0009.bin",
+        "mobile-0010.bin",
+        "mobile-0011.bin",
+        "mobile-0012.bin",
+        "mobile-0013.bin",
+        "mobile-0014.bin",
+        "mobile-0015.bin",
+        "mobile-0016.bin",
+        "mobile-0017.bin",
+        "mobile-0018.bin",
+        "mobile-0019.bin",
+        "mobile-0020.bin",
+        "mobile-0021.bin",
+        "mobile-0022.bin",
+        "mobile-0023.bin",
+        "mobile-0024.bin",
+        "mobile-0025.bin",
+        "mobile-0026.bin",
+        "mobile-0027.bin",
+        "mobile-0028.bin",
+        "mobile-0029.bin",
+        "mobile-0030.bin",
+        "mobile-0031.bin",
+        "mobile-0032.bin",
+        "mobile-0033.bin",
+        "mobile-0034.bin",
+        "mobile-0035.bin",
+        "mobile-0036.bin",
+        "mobile-0037.bin",
+        "mobile-0038.bin",
+        "mobile-0039.bin",
+        "mobile-0040.bin",
+        "mobile-0041.bin",
+        "mobile-0042.bin",
+        "mobile-0043.bin",
+        "mobile-0044.bin",
+        "mobile-0045.bin",
+        "mobile-0046.bin",
+        "mobile-0047.bin",
+        "mobile-0048.bin",
+        "mobile-0049.bin",
+        "mobile-0050.bin",
+        "mobile-0051.bin",
+        "mobile-0052.bin",
+        "mobile-0053.bin"
+    ],
+    "entries": [
+        {
+            "code": 32864,
+            "page": 0,
+            "pcOffset": 1243514,
+            "pcLength": 226708,
+            "mobileOffset": 900842,
+            "mobileLength": 155492,
+            "parts": 4
+        },
+        {
+            "code": 62121,
+            "page": 0,
+            "pcOffset": 1470222,
+            "pcLength": 148404,
+            "mobileOffset": 1056334,
+            "mobileLength": 112452,
+            "parts": 1
+        },
+        {
+            "code": 549481,
+            "page": 0,
+            "pcOffset": 1618626,
+            "pcLength": 161004,
+            "mobileOffset": 1168786,
+            "mobileLength": 125052,
+            "parts": 1
+        },
+        {
+            "code": 732302,
+            "page": 0,
+            "pcOffset": 1779630,
+            "pcLength": 297390,
+            "mobileOffset": 1293838,
+            "mobileLength": 226862,
+            "parts": 4
+        },
+        {
+            "code": 756652,
+            "page": 0,
+            "pcOffset": 2077020,
+            "pcLength": 127836,
+            "mobileOffset": 1520700,
+            "mobileLength": 91884,
+            "parts": 1
+        },
+        {
+            "code": 1184620,
+            "page": 0,
+            "pcOffset": 2204856,
+            "pcLength": 245888,
+            "mobileOffset": 1612584,
+            "mobileLength": 173984,
+            "parts": 2
+        },
+        {
+            "code": 1641882,
+            "page": 0,
+            "pcOffset": 2450744,
+            "pcLength": 222760,
+            "mobileOffset": 1786568,
+            "mobileLength": 151896,
+            "parts": 5
+        },
+        {
+            "code": 1761063,
+            "page": 1,
+            "pcOffset": 20,
+            "pcLength": 254248,
+            "mobileOffset": 20,
+            "mobileLength": 175432,
+            "parts": 6
+        },
+        {
+            "code": 1784619,
+            "page": 1,
+            "pcOffset": 254268,
+            "pcLength": 229084,
+            "mobileOffset": 175452,
+            "mobileLength": 157180,
+            "parts": 2
+        },
+        {
+            "code": 1929294,
+            "page": 1,
+            "pcOffset": 483352,
+            "pcLength": 307904,
+            "mobileOffset": 332632,
+            "mobileLength": 238256,
+            "parts": 9
+        },
+        {
+            "code": 2118022,
+            "page": 1,
+            "pcOffset": 791256,
+            "pcLength": 219924,
+            "mobileOffset": 570888,
+            "mobileLength": 148020,
+            "parts": 2
+        },
+        {
+            "code": 2483611,
+            "page": 1,
+            "pcOffset": 1011180,
+            "pcLength": 210200,
+            "mobileOffset": 718908,
+            "mobileLength": 140376,
+            "parts": 7
+        },
+        {
+            "code": 2504891,
+            "page": 1,
+            "pcOffset": 1221380,
+            "pcLength": 233946,
+            "mobileOffset": 859284,
+            "mobileLength": 163418,
+            "parts": 4
+        },
+        {
+            "code": 2792265,
+            "page": 1,
+            "pcOffset": 1455326,
+            "pcLength": 233600,
+            "mobileOffset": 1022702,
+            "mobileLength": 163088,
+            "parts": 6
+        },
+        {
+            "code": 2863439,
+            "page": 1,
+            "pcOffset": 1688926,
+            "pcLength": 239368,
+            "mobileOffset": 1185790,
+            "mobileLength": 168856,
+            "parts": 6
+        },
+        {
+            "code": 2906250,
+            "page": 1,
+            "pcOffset": 1928294,
+            "pcLength": 173772,
+            "mobileOffset": 1354646,
+            "mobileLength": 138764,
+            "parts": 7
+        },
+        {
+            "code": 2957055,
+            "page": 1,
+            "pcOffset": 2102066,
+            "pcLength": 218748,
+            "mobileOffset": 1493410,
+            "mobileLength": 148236,
+            "parts": 5
+        },
+        {
+            "code": 2964201,
+            "page": 1,
+            "pcOffset": 2320814,
+            "pcLength": 233124,
+            "mobileOffset": 1641646,
+            "mobileLength": 162612,
+            "parts": 5
+        },
+        {
+            "code": 2971090,
+            "page": 1,
+            "pcOffset": 2553938,
+            "pcLength": 233040,
+            "mobileOffset": 1804258,
+            "mobileLength": 162528,
+            "parts": 6
+        },
+        {
+            "code": 3056267,
+            "page": 2,
+            "pcOffset": 20,
+            "pcLength": 233078,
+            "mobileOffset": 20,
+            "mobileLength": 163254,
+            "parts": 7
+        },
+        {
+            "code": 3170832,
+            "page": 2,
+            "pcOffset": 233098,
+            "pcLength": 140752,
+            "mobileOffset": 163274,
+            "mobileLength": 104800,
+            "parts": 1
+        },
+        {
+            "code": 3606209,
+            "page": 2,
+            "pcOffset": 373850,
+            "pcLength": 222988,
+            "mobileOffset": 268074,
+            "mobileLength": 152460,
+            "parts": 4
+        },
+        {
+            "code": 3627449,
+            "page": 2,
+            "pcOffset": 596838,
+            "pcLength": 227956,
+            "mobileOffset": 420534,
+            "mobileLength": 158132,
+            "parts": 6
+        },
+        {
+            "code": 3732747,
+            "page": 2,
+            "pcOffset": 824794,
+            "pcLength": 198988,
+            "mobileOffset": 578666,
+            "mobileLength": 128460,
+            "parts": 4
+        },
+        {
+            "code": 3797883,
+            "page": 2,
+            "pcOffset": 1023782,
+            "pcLength": 251908,
+            "mobileOffset": 707126,
+            "mobileLength": 180692,
+            "parts": 3
+        },
+        {
+            "code": 3985011,
+            "page": 2,
+            "pcOffset": 1275690,
+            "pcLength": 233736,
+            "mobileOffset": 887818,
+            "mobileLength": 164616,
+            "parts": 11
+        },
+        {
+            "code": 4035199,
+            "page": 2,
+            "pcOffset": 1509426,
+            "pcLength": 238280,
+            "mobileOffset": 1052434,
+            "mobileLength": 168456,
+            "parts": 9
+        },
+        {
+            "code": 4179849,
+            "page": 2,
+            "pcOffset": 1747706,
+            "pcLength": 243928,
+            "mobileOffset": 1220890,
+            "mobileLength": 174456,
+            "parts": 7
+        },
+        {
+            "code": 4392470,
+            "page": 2,
+            "pcOffset": 1991634,
+            "pcLength": 197148,
+            "mobileOffset": 1395346,
+            "mobileLength": 126620,
+            "parts": 4
+        },
+        {
+            "code": 4796100,
+            "page": 2,
+            "pcOffset": 2188782,
+            "pcLength": 240420,
+            "mobileOffset": 1521966,
+            "mobileLength": 170948,
+            "parts": 8
+        },
+        {
+            "code": 4849037,
+            "page": 2,
+            "pcOffset": 2429202,
+            "pcLength": 227044,
+            "mobileOffset": 1692914,
+            "mobileLength": 157220,
+            "parts": 6
+        },
+        {
+            "code": 4931562,
+            "page": 3,
+            "pcOffset": 20,
+            "pcLength": 249900,
+            "mobileOffset": 20,
+            "mobileLength": 179724,
+            "parts": 7
+        },
+        {
+            "code": 5053103,
+            "page": 3,
+            "pcOffset": 249920,
+            "pcLength": 239768,
+            "mobileOffset": 179744,
+            "mobileLength": 169592,
+            "parts": 5
+        },
+        {
+            "code": 5257687,
+            "page": 3,
+            "pcOffset": 489688,
+            "pcLength": 147284,
+            "mobileOffset": 349336,
+            "mobileLength": 94052,
+            "parts": 5
+        },
+        {
+            "code": 5405694,
+            "page": 3,
+            "pcOffset": 636972,
+            "pcLength": 250836,
+            "mobileOffset": 443388,
+            "mobileLength": 180308,
+            "parts": 4
+        },
+        {
+            "code": 5628232,
+            "page": 3,
+            "pcOffset": 887808,
+            "pcLength": 205122,
+            "mobileOffset": 623696,
+            "mobileLength": 133906,
+            "parts": 3
+        },
+        {
+            "code": 5640330,
+            "page": 3,
+            "pcOffset": 1092930,
+            "pcLength": 247646,
+            "mobileOffset": 757602,
+            "mobileLength": 176430,
+            "parts": 3
+        },
+        {
+            "code": 5818798,
+            "page": 3,
+            "pcOffset": 1340576,
+            "pcLength": 204840,
+            "mobileOffset": 934032,
+            "mobileLength": 144008,
+            "parts": 7
+        },
+        {
+            "code": 5901497,
+            "page": 3,
+            "pcOffset": 1545416,
+            "pcLength": 236372,
+            "mobileOffset": 1078040,
+            "mobileLength": 166196,
+            "parts": 5
+        },
+        {
+            "code": 6103114,
+            "page": 3,
+            "pcOffset": 1781788,
+            "pcLength": 177352,
+            "mobileOffset": 1244236,
+            "mobileLength": 124456,
+            "parts": 3
+        },
+        {
+            "code": 6285791,
+            "page": 3,
+            "pcOffset": 1959140,
+            "pcLength": 237720,
+            "mobileOffset": 1368692,
+            "mobileLength": 167544,
+            "parts": 8
+        },
+        {
+            "code": 6297941,
+            "page": 3,
+            "pcOffset": 2196860,
+            "pcLength": 177774,
+            "mobileOffset": 1536236,
+            "mobileLength": 124190,
+            "parts": 2
+        },
+        {
+            "code": 6367785,
+            "page": 3,
+            "pcOffset": 2374634,
+            "pcLength": 243514,
+            "mobileOffset": 1660426,
+            "mobileLength": 173690,
+            "parts": 7
+        },
+        {
+            "code": 6368038,
+            "page": 4,
+            "pcOffset": 20,
+            "pcLength": 238322,
+            "mobileOffset": 20,
+            "mobileLength": 168146,
+            "parts": 6
+        },
+        {
+            "code": 6400512,
+            "page": 4,
+            "pcOffset": 238342,
+            "pcLength": 255186,
+            "mobileOffset": 168166,
+            "mobileLength": 185010,
+            "parts": 7
+        },
+        {
+            "code": 6840573,
+            "page": 4,
+            "pcOffset": 493528,
+            "pcLength": 215180,
+            "mobileOffset": 353176,
+            "mobileLength": 145356,
+            "parts": 6
+        },
+        {
+            "code": 6979239,
+            "page": 4,
+            "pcOffset": 708708,
+            "pcLength": 219802,
+            "mobileOffset": 498532,
+            "mobileLength": 149978,
+            "parts": 7
+        },
+        {
+            "code": 7019529,
+            "page": 4,
+            "pcOffset": 928510,
+            "pcLength": 207072,
+            "mobileOffset": 648510,
+            "mobileLength": 136560,
+            "parts": 5
+        },
+        {
+            "code": 7089711,
+            "page": 4,
+            "pcOffset": 1135582,
+            "pcLength": 223860,
+            "mobileOffset": 785070,
+            "mobileLength": 158532,
+            "parts": 9
+        },
+        {
+            "code": 7225792,
+            "page": 4,
+            "pcOffset": 1359442,
+            "pcLength": 197888,
+            "mobileOffset": 943602,
+            "mobileLength": 129008,
+            "parts": 5
+        },
+        {
+            "code": 7359741,
+            "page": 4,
+            "pcOffset": 1557330,
+            "pcLength": 247548,
+            "mobileOffset": 1072610,
+            "mobileLength": 176332,
+            "parts": 3
+        },
+        {
+            "code": 7489323,
+            "page": 4,
+            "pcOffset": 1804878,
+            "pcLength": 225500,
+            "mobileOffset": 1248942,
+            "mobileLength": 156028,
+            "parts": 10
+        },
+        {
+            "code": 7526150,
+            "page": 4,
+            "pcOffset": 2030378,
+            "pcLength": 250956,
+            "mobileOffset": 1404970,
+            "mobileLength": 179052,
+            "parts": 3
+        },
+        {
+            "code": 7562372,
+            "page": 4,
+            "pcOffset": 2281334,
+            "pcLength": 219392,
+            "mobileOffset": 1584022,
+            "mobileLength": 148528,
+            "parts": 4
+        },
+        {
+            "code": 7670542,
+            "page": 4,
+            "pcOffset": 2500726,
+            "pcLength": 247708,
+            "mobileOffset": 1732550,
+            "mobileLength": 177196,
+            "parts": 8
+        },
+        {
+            "code": 7805359,
+            "page": 5,
+            "pcOffset": 20,
+            "pcLength": 209088,
+            "mobileOffset": 20,
+            "mobileLength": 138400,
+            "parts": 6
+        },
+        {
+            "code": 7892180,
+            "page": 5,
+            "pcOffset": 209108,
+            "pcLength": 219924,
+            "mobileOffset": 138420,
+            "mobileLength": 148020,
+            "parts": 2
+        },
+        {
+            "code": 7914843,
+            "page": 5,
+            "pcOffset": 429032,
+            "pcLength": 278414,
+            "mobileOffset": 286440,
+            "mobileLength": 204974,
+            "parts": 16
+        },
+        {
+            "code": 8058240,
+            "page": 5,
+            "pcOffset": 707446,
+            "pcLength": 216774,
+            "mobileOffset": 491414,
+            "mobileLength": 150230,
+            "parts": 5
+        },
+        {
+            "code": 8131171,
+            "page": 5,
+            "pcOffset": 924220,
+            "pcLength": 209184,
+            "mobileOffset": 641644,
+            "mobileLength": 137280,
+            "parts": 2
+        },
+        {
+            "code": 8201910,
+            "page": 5,
+            "pcOffset": 1133404,
+            "pcLength": 256210,
+            "mobileOffset": 778924,
+            "mobileLength": 184994,
+            "parts": 3
+        },
+        {
+            "code": 8327462,
+            "page": 5,
+            "pcOffset": 1389614,
+            "pcLength": 172928,
+            "mobileOffset": 963918,
+            "mobileLength": 136976,
+            "parts": 1
+        },
+        {
+            "code": 8353769,
+            "page": 5,
+            "pcOffset": 1562542,
+            "pcLength": 236176,
+            "mobileOffset": 1100894,
+            "mobileLength": 164272,
+            "parts": 2
+        },
+        {
+            "code": 8471389,
+            "page": 5,
+            "pcOffset": 1798718,
+            "pcLength": 261748,
+            "mobileOffset": 1265166,
+            "mobileLength": 190532,
+            "parts": 3
+        },
+        {
+            "code": 8783685,
+            "page": 5,
+            "pcOffset": 2060466,
+            "pcLength": 186028,
+            "mobileOffset": 1455698,
+            "mobileLength": 115164,
+            "parts": 4
+        },
+        {
+            "code": 8944575,
+            "page": 5,
+            "pcOffset": 2246494,
+            "pcLength": 171216,
+            "mobileOffset": 1570862,
+            "mobileLength": 109168,
+            "parts": 6
+        },
+        {
+            "code": 9076207,
+            "page": 5,
+            "pcOffset": 2417710,
+            "pcLength": 230700,
+            "mobileOffset": 1680030,
+            "mobileLength": 158796,
+            "parts": 2
+        },
+        {
+            "code": 9159938,
+            "page": 6,
+            "pcOffset": 20,
+            "pcLength": 157936,
+            "mobileOffset": 20,
+            "mobileLength": 121984,
+            "parts": 1
+        },
+        {
+            "code": 9197735,
+            "page": 6,
+            "pcOffset": 157956,
+            "pcLength": 239268,
+            "mobileOffset": 122004,
+            "mobileLength": 167364,
+            "parts": 2
+        },
+        {
+            "code": 9293977,
+            "page": 6,
+            "pcOffset": 397224,
+            "pcLength": 221686,
+            "mobileOffset": 289368,
+            "mobileLength": 164822,
+            "parts": 6
+        },
+        {
+            "code": 9430387,
+            "page": 6,
+            "pcOffset": 618910,
+            "pcLength": 133920,
+            "mobileOffset": 454190,
+            "mobileLength": 97968,
+            "parts": 1
+        },
+        {
+            "code": 9540040,
+            "page": 6,
+            "pcOffset": 752830,
+            "pcLength": 236312,
+            "mobileOffset": 552158,
+            "mobileLength": 165448,
+            "parts": 5
+        },
+        {
+            "code": 9653271,
+            "page": 6,
+            "pcOffset": 989142,
+            "pcLength": 219398,
+            "mobileOffset": 717606,
+            "mobileLength": 147494,
+            "parts": 2
+        },
+        {
+            "code": 10071456,
+            "page": 6,
+            "pcOffset": 1208540,
+            "pcLength": 233078,
+            "mobileOffset": 865100,
+            "mobileLength": 163254,
+            "parts": 7
+        },
+        {
+            "code": 10189126,
+            "page": 6,
+            "pcOffset": 1441618,
+            "pcLength": 246200,
+            "mobileOffset": 1028354,
+            "mobileLength": 175688,
+            "parts": 5
+        },
+        {
+            "code": 10202894,
+            "page": 6,
+            "pcOffset": 1687818,
+            "pcLength": 237792,
+            "mobileOffset": 1204042,
+            "mobileLength": 166576,
+            "parts": 4
+        },
+        {
+            "code": 10262698,
+            "page": 6,
+            "pcOffset": 1925610,
+            "pcLength": 252806,
+            "mobileOffset": 1370618,
+            "mobileLength": 180902,
+            "parts": 2
+        },
+        {
+            "code": 10315429,
+            "page": 6,
+            "pcOffset": 2178416,
+            "pcLength": 187468,
+            "mobileOffset": 1551520,
+            "mobileLength": 115564,
+            "parts": 2
+        },
+        {
+            "code": 10476868,
+            "page": 6,
+            "pcOffset": 2365884,
+            "pcLength": 248756,
+            "mobileOffset": 1667084,
+            "mobileLength": 177540,
+            "parts": 3
+        },
+        {
+            "code": 10538007,
+            "page": 7,
+            "pcOffset": 20,
+            "pcLength": 216998,
+            "mobileOffset": 20,
+            "mobileLength": 155462,
+            "parts": 5
+        },
+        {
+            "code": 10598400,
+            "page": 7,
+            "pcOffset": 217018,
+            "pcLength": 167168,
+            "mobileOffset": 155482,
+            "mobileLength": 131216,
+            "parts": 1
+        },
+        {
+            "code": 11250655,
+            "page": 7,
+            "pcOffset": 384186,
+            "pcLength": 231776,
+            "mobileOffset": 286698,
+            "mobileLength": 161264,
+            "parts": 5
+        },
+        {
+            "code": 11324436,
+            "page": 7,
+            "pcOffset": 615962,
+            "pcLength": 147440,
+            "mobileOffset": 447962,
+            "mobileLength": 111488,
+            "parts": 1
+        },
+        {
+            "code": 11384280,
+            "page": 7,
+            "pcOffset": 763402,
+            "pcLength": 204332,
+            "mobileOffset": 559450,
+            "mobileLength": 168380,
+            "parts": 1
+        },
+        {
+            "code": 11714098,
+            "page": 7,
+            "pcOffset": 967734,
+            "pcLength": 211944,
+            "mobileOffset": 727830,
+            "mobileLength": 140040,
+            "parts": 2
+        },
+        {
+            "code": 11793047,
+            "page": 7,
+            "pcOffset": 1179678,
+            "pcLength": 171296,
+            "mobileOffset": 867870,
+            "mobileLength": 135344,
+            "parts": 1
+        },
+        {
+            "code": 11901678,
+            "page": 7,
+            "pcOffset": 1350974,
+            "pcLength": 237236,
+            "mobileOffset": 1003214,
+            "mobileLength": 167060,
+            "parts": 5
+        },
+        {
+            "code": 12146024,
+            "page": 7,
+            "pcOffset": 1588210,
+            "pcLength": 207216,
+            "mobileOffset": 1170274,
+            "mobileLength": 135312,
+            "parts": 2
+        },
+        {
+            "code": 12206212,
+            "page": 7,
+            "pcOffset": 1795426,
+            "pcLength": 248278,
+            "mobileOffset": 1305586,
+            "mobileLength": 177750,
+            "parts": 4
+        },
+        {
+            "code": 12436646,
+            "page": 7,
+            "pcOffset": 2043704,
+            "pcLength": 205316,
+            "mobileOffset": 1483336,
+            "mobileLength": 135140,
+            "parts": 7
+        },
+        {
+            "code": 12472242,
+            "page": 7,
+            "pcOffset": 2249020,
+            "pcLength": 233444,
+            "mobileOffset": 1618476,
+            "mobileLength": 162916,
+            "parts": 4
+        },
+        {
+            "code": 12829151,
+            "page": 8,
+            "pcOffset": 20,
+            "pcLength": 226866,
+            "mobileOffset": 20,
+            "mobileLength": 159554,
+            "parts": 9
+        },
+        {
+            "code": 13039848,
+            "page": 8,
+            "pcOffset": 226886,
+            "pcLength": 238936,
+            "mobileOffset": 159574,
+            "mobileLength": 167032,
+            "parts": 2
+        },
+        {
+            "code": 13069066,
+            "page": 8,
+            "pcOffset": 465822,
+            "pcLength": 218840,
+            "mobileOffset": 326606,
+            "mobileLength": 148328,
+            "parts": 6
+        },
+        {
+            "code": 13193642,
+            "page": 8,
+            "pcOffset": 684662,
+            "pcLength": 212892,
+            "mobileOffset": 474934,
+            "mobileLength": 142028,
+            "parts": 5
+        },
+        {
+            "code": 13215230,
+            "page": 8,
+            "pcOffset": 897554,
+            "pcLength": 231002,
+            "mobileOffset": 616962,
+            "mobileLength": 160826,
+            "parts": 5
+        },
+        {
+            "code": 13429800,
+            "page": 8,
+            "pcOffset": 1128556,
+            "pcLength": 155424,
+            "mobileOffset": 777788,
+            "mobileLength": 119472,
+            "parts": 1
+        },
+        {
+            "code": 13599884,
+            "page": 8,
+            "pcOffset": 1283980,
+            "pcLength": 241892,
+            "mobileOffset": 897260,
+            "mobileLength": 171364,
+            "parts": 4
+        },
+        {
+            "code": 13723605,
+            "page": 8,
+            "pcOffset": 1525872,
+            "pcLength": 143620,
+            "mobileOffset": 1068624,
+            "mobileLength": 101956,
+            "parts": 11
+        },
+        {
+            "code": 13945283,
+            "page": 8,
+            "pcOffset": 1669492,
+            "pcLength": 233332,
+            "mobileOffset": 1170580,
+            "mobileLength": 163508,
+            "parts": 6
+        },
+        {
+            "code": 14015067,
+            "page": 8,
+            "pcOffset": 1902824,
+            "pcLength": 157936,
+            "mobileOffset": 1334088,
+            "mobileLength": 121984,
+            "parts": 1
+        },
+        {
+            "code": 14037717,
+            "page": 8,
+            "pcOffset": 2060760,
+            "pcLength": 241124,
+            "mobileOffset": 1456072,
+            "mobileLength": 171300,
+            "parts": 6
+        },
+        {
+            "code": 14141448,
+            "page": 8,
+            "pcOffset": 2301884,
+            "pcLength": 213588,
+            "mobileOffset": 1627372,
+            "mobileLength": 141684,
+            "parts": 2
+        },
+        {
+            "code": 14181608,
+            "page": 9,
+            "pcOffset": 20,
+            "pcLength": 174792,
+            "mobileOffset": 20,
+            "mobileLength": 114312,
+            "parts": 7
+        },
+        {
+            "code": 14708569,
+            "page": 9,
+            "pcOffset": 174812,
+            "pcLength": 218644,
+            "mobileOffset": 114332,
+            "mobileLength": 157812,
+            "parts": 7
+        },
+        {
+            "code": 14851496,
+            "page": 9,
+            "pcOffset": 393456,
+            "pcLength": 189656,
+            "mobileOffset": 272144,
+            "mobileLength": 117752,
+            "parts": 2
+        },
+        {
+            "code": 14977074,
+            "page": 9,
+            "pcOffset": 583112,
+            "pcLength": 245120,
+            "mobileOffset": 389896,
+            "mobileLength": 173216,
+            "parts": 2
+        },
+        {
+            "code": 15023985,
+            "page": 9,
+            "pcOffset": 828232,
+            "pcLength": 218772,
+            "mobileOffset": 563112,
+            "mobileLength": 146868,
+            "parts": 2
+        },
+        {
+            "code": 15025844,
+            "page": 9,
+            "pcOffset": 1047004,
+            "pcLength": 207260,
+            "mobileOffset": 709980,
+            "mobileLength": 141068,
+            "parts": 5
+        },
+        {
+            "code": 15042735,
+            "page": 9,
+            "pcOffset": 1254264,
+            "pcLength": 185000,
+            "mobileOffset": 851048,
+            "mobileLength": 114824,
+            "parts": 5
+        },
+        {
+            "code": 15150365,
+            "page": 9,
+            "pcOffset": 1439264,
+            "pcLength": 216478,
+            "mobileOffset": 965872,
+            "mobileLength": 144574,
+            "parts": 2
+        },
+        {
+            "code": 15237615,
+            "page": 9,
+            "pcOffset": 1655742,
+            "pcLength": 249196,
+            "mobileOffset": 1110446,
+            "mobileLength": 180076,
+            "parts": 8
+        },
+        {
+            "code": 15303296,
+            "page": 9,
+            "pcOffset": 1904938,
+            "pcLength": 208388,
+            "mobileOffset": 1290522,
+            "mobileLength": 136484,
+            "parts": 2
+        },
+        {
+            "code": 15367030,
+            "page": 9,
+            "pcOffset": 2113326,
+            "pcLength": 174090,
+            "mobileOffset": 1427006,
+            "mobileLength": 112218,
+            "parts": 4
+        },
+        {
+            "code": 15401633,
+            "page": 9,
+            "pcOffset": 2287416,
+            "pcLength": 222344,
+            "mobileOffset": 1539224,
+            "mobileLength": 152168,
+            "parts": 7
+        },
+        {
+            "code": 15480588,
+            "page": 10,
+            "pcOffset": 20,
+            "pcLength": 222216,
+            "mobileOffset": 20,
+            "mobileLength": 160344,
+            "parts": 4
+        },
+        {
+            "code": 15507080,
+            "page": 10,
+            "pcOffset": 222236,
+            "pcLength": 210358,
+            "mobileOffset": 160364,
+            "mobileLength": 139142,
+            "parts": 3
+        },
+        {
+            "code": 15820147,
+            "page": 10,
+            "pcOffset": 432594,
+            "pcLength": 198608,
+            "mobileOffset": 299506,
+            "mobileLength": 136736,
+            "parts": 6
+        },
+        {
+            "code": 16229315,
+            "page": 10,
+            "pcOffset": 631202,
+            "pcLength": 172720,
+            "mobileOffset": 436242,
+            "mobileLength": 111536,
+            "parts": 7
+        },
+        {
+            "code": 16246527,
+            "page": 10,
+            "pcOffset": 803922,
+            "pcLength": 161004,
+            "mobileOffset": 547778,
+            "mobileLength": 125052,
+            "parts": 1
+        },
+        {
+            "code": 16353197,
+            "page": 10,
+            "pcOffset": 964926,
+            "pcLength": 173772,
+            "mobileOffset": 672830,
+            "mobileLength": 138764,
+            "parts": 7
+        },
+        {
+            "code": 16507828,
+            "page": 10,
+            "pcOffset": 1138698,
+            "pcLength": 178492,
+            "mobileOffset": 811594,
+            "mobileLength": 112300,
+            "parts": 6
+        },
+        {
+            "code": 16768387,
+            "page": 10,
+            "pcOffset": 1317190,
+            "pcLength": 221048,
+            "mobileOffset": 923894,
+            "mobileLength": 149144,
+            "parts": 2
+        },
+        {
+            "code": 16899564,
+            "page": 10,
+            "pcOffset": 1538238,
+            "pcLength": 239100,
+            "mobileOffset": 1073038,
+            "mobileLength": 169100,
+            "parts": 6
+        },
+        {
+            "code": 16972957,
+            "page": 10,
+            "pcOffset": 1777338,
+            "pcLength": 242900,
+            "mobileOffset": 1242138,
+            "mobileLength": 172388,
+            "parts": 5
+        },
+        {
+            "code": 17115745,
+            "page": 10,
+            "pcOffset": 2020238,
+            "pcLength": 153098,
+            "mobileOffset": 1414526,
+            "mobileLength": 117146,
+            "parts": 1
+        },
+        {
+            "code": 17192817,
+            "page": 10,
+            "pcOffset": 2173336,
+            "pcLength": 221174,
+            "mobileOffset": 1531672,
+            "mobileLength": 150662,
+            "parts": 6
+        },
+        {
+            "code": 17214465,
+            "page": 11,
+            "pcOffset": 20,
+            "pcLength": 224542,
+            "mobileOffset": 20,
+            "mobileLength": 155070,
+            "parts": 10
+        },
+        {
+            "code": 17238333,
+            "page": 11,
+            "pcOffset": 224562,
+            "pcLength": 185592,
+            "mobileOffset": 155090,
+            "mobileLength": 115080,
+            "parts": 5
+        },
+        {
+            "code": 17358176,
+            "page": 11,
+            "pcOffset": 410154,
+            "pcLength": 237320,
+            "mobileOffset": 270170,
+            "mobileLength": 167496,
+            "parts": 6
+        },
+        {
+            "code": 17441953,
+            "page": 11,
+            "pcOffset": 647474,
+            "pcLength": 201350,
+            "mobileOffset": 437666,
+            "mobileLength": 137318,
+            "parts": 7
+        },
+        {
+            "code": 17511156,
+            "page": 11,
+            "pcOffset": 848824,
+            "pcLength": 241468,
+            "mobileOffset": 574984,
+            "mobileLength": 169564,
+            "parts": 2
+        },
+        {
+            "code": 17535588,
+            "page": 11,
+            "pcOffset": 1090292,
+            "pcLength": 221130,
+            "mobileOffset": 744548,
+            "mobileLength": 150618,
+            "parts": 5
+        },
+        {
+            "code": 17733394,
+            "page": 11,
+            "pcOffset": 1311422,
+            "pcLength": 196452,
+            "mobileOffset": 895166,
+            "mobileLength": 124548,
+            "parts": 2
+        },
+        {
+            "code": 17881964,
+            "page": 11,
+            "pcOffset": 1507874,
+            "pcLength": 226320,
+            "mobileOffset": 1019714,
+            "mobileLength": 155456,
+            "parts": 4
+        },
+        {
+            "code": 17968114,
+            "page": 11,
+            "pcOffset": 1734194,
+            "pcLength": 216890,
+            "mobileOffset": 1175170,
+            "mobileLength": 146714,
+            "parts": 5
+        },
+        {
+            "code": 17985575,
+            "page": 11,
+            "pcOffset": 1951084,
+            "pcLength": 221416,
+            "mobileOffset": 1321884,
+            "mobileLength": 149512,
+            "parts": 2
+        },
+        {
+            "code": 18036057,
+            "page": 11,
+            "pcOffset": 2172500,
+            "pcLength": 258796,
+            "mobileOffset": 1471396,
+            "mobileLength": 189324,
+            "parts": 8
+        },
+        {
+            "code": 18180762,
+            "page": 11,
+            "pcOffset": 2431296,
+            "pcLength": 148336,
+            "mobileOffset": 1660720,
+            "mobileLength": 112384,
+            "parts": 1
+        },
+        {
+            "code": 18246479,
+            "page": 12,
+            "pcOffset": 20,
+            "pcLength": 221374,
+            "mobileOffset": 20,
+            "mobileLength": 152494,
+            "parts": 5
+        },
+        {
+            "code": 18710707,
+            "page": 12,
+            "pcOffset": 221394,
+            "pcLength": 177984,
+            "mobileOffset": 152514,
+            "mobileLength": 142032,
+            "parts": 1
+        },
+        {
+            "code": 18914778,
+            "page": 12,
+            "pcOffset": 399378,
+            "pcLength": 209566,
+            "mobileOffset": 294546,
+            "mobileLength": 138526,
+            "parts": 5
+        },
+        {
+            "code": 19066538,
+            "page": 12,
+            "pcOffset": 608944,
+            "pcLength": 162312,
+            "mobileOffset": 433072,
+            "mobileLength": 127048,
+            "parts": 2
+        },
+        {
+            "code": 19153634,
+            "page": 12,
+            "pcOffset": 771256,
+            "pcLength": 243324,
+            "mobileOffset": 560120,
+            "mobileLength": 173324,
+            "parts": 7
+        },
+        {
+            "code": 19737320,
+            "page": 12,
+            "pcOffset": 1014580,
+            "pcLength": 240450,
+            "mobileOffset": 733444,
+            "mobileLength": 169586,
+            "parts": 4
+        },
+        {
+            "code": 20060230,
+            "page": 12,
+            "pcOffset": 1255030,
+            "pcLength": 224952,
+            "mobileOffset": 903030,
+            "mobileLength": 154440,
+            "parts": 5
+        },
+        {
+            "code": 20277860,
+            "page": 12,
+            "pcOffset": 1479982,
+            "pcLength": 242152,
+            "mobileOffset": 1057470,
+            "mobileLength": 171624,
+            "parts": 4
+        },
+        {
+            "code": 20315854,
+            "page": 12,
+            "pcOffset": 1722134,
+            "pcLength": 108044,
+            "mobileOffset": 1229094,
+            "mobileLength": 72092,
+            "parts": 1
+        },
+        {
+            "code": 20394040,
+            "page": 12,
+            "pcOffset": 1830178,
+            "pcLength": 220396,
+            "mobileOffset": 1301186,
+            "mobileLength": 153852,
+            "parts": 6
+        },
+        {
+            "code": 20541432,
+            "page": 12,
+            "pcOffset": 2050574,
+            "pcLength": 245034,
+            "mobileOffset": 1455038,
+            "mobileLength": 177546,
+            "parts": 8
+        },
+        {
+            "code": 20624263,
+            "page": 12,
+            "pcOffset": 2295608,
+            "pcLength": 222968,
+            "mobileOffset": 1632584,
+            "mobileLength": 151064,
+            "parts": 2
+        },
+        {
+            "code": 20848593,
+            "page": 13,
+            "pcOffset": 20,
+            "pcLength": 217234,
+            "mobileOffset": 20,
+            "mobileLength": 147058,
+            "parts": 5
+        },
+        {
+            "code": 21239280,
+            "page": 13,
+            "pcOffset": 217254,
+            "pcLength": 218924,
+            "mobileOffset": 147078,
+            "mobileLength": 148412,
+            "parts": 9
+        },
+        {
+            "code": 21263083,
+            "page": 13,
+            "pcOffset": 436178,
+            "pcLength": 198988,
+            "mobileOffset": 295490,
+            "mobileLength": 133132,
+            "parts": 6
+        },
+        {
+            "code": 21347810,
+            "page": 13,
+            "pcOffset": 635166,
+            "pcLength": 205534,
+            "mobileOffset": 428622,
+            "mobileLength": 134670,
+            "parts": 6
+        },
+        {
+            "code": 21417692,
+            "page": 13,
+            "pcOffset": 840700,
+            "pcLength": 207260,
+            "mobileOffset": 563292,
+            "mobileLength": 141068,
+            "parts": 5
+        },
+        {
+            "code": 21817254,
+            "page": 13,
+            "pcOffset": 1047960,
+            "pcLength": 158432,
+            "mobileOffset": 704360,
+            "mobileLength": 112720,
+            "parts": 9
+        },
+        {
+            "code": 22026707,
+            "page": 13,
+            "pcOffset": 1206392,
+            "pcLength": 213598,
+            "mobileOffset": 817080,
+            "mobileLength": 142734,
+            "parts": 5
+        },
+        {
+            "code": 22855882,
+            "page": 13,
+            "pcOffset": 1419990,
+            "pcLength": 165432,
+            "mobileOffset": 959814,
+            "mobileLength": 129480,
+            "parts": 1
+        },
+        {
+            "code": 22910685,
+            "page": 13,
+            "pcOffset": 1585422,
+            "pcLength": 243928,
+            "mobileOffset": 1089294,
+            "mobileLength": 174456,
+            "parts": 7
+        },
+        {
+            "code": 23032273,
+            "page": 13,
+            "pcOffset": 1829350,
+            "pcLength": 231164,
+            "mobileOffset": 1263750,
+            "mobileLength": 159260,
+            "parts": 2
+        },
+        {
+            "code": 23659124,
+            "page": 13,
+            "pcOffset": 2060514,
+            "pcLength": 224372,
+            "mobileOffset": 1423010,
+            "mobileLength": 153156,
+            "parts": 3
+        },
+        {
+            "code": 23771716,
+            "page": 13,
+            "pcOffset": 2284886,
+            "pcLength": 193970,
+            "mobileOffset": 1576166,
+            "mobileLength": 122754,
+            "parts": 3
+        },
+        {
+            "code": 23995348,
+            "page": 0,
+            "pcOffset": 20,
+            "pcLength": 256472,
+            "mobileOffset": 20,
+            "mobileLength": 194072,
+            "parts": 3
+        },
+        {
+            "code": 24194033,
+            "page": 14,
+            "pcOffset": 20,
+            "pcLength": 143528,
+            "mobileOffset": 20,
+            "mobileLength": 107576,
+            "parts": 1
+        },
+        {
+            "code": 24311372,
+            "page": 14,
+            "pcOffset": 143548,
+            "pcLength": 240408,
+            "mobileOffset": 107596,
+            "mobileLength": 170232,
+            "parts": 7
+        },
+        {
+            "code": 24348204,
+            "page": 14,
+            "pcOffset": 383956,
+            "pcLength": 218110,
+            "mobileOffset": 277828,
+            "mobileLength": 146206,
+            "parts": 2
+        },
+        {
+            "code": 24433920,
+            "page": 14,
+            "pcOffset": 602066,
+            "pcLength": 170920,
+            "mobileOffset": 424034,
+            "mobileLength": 127720,
+            "parts": 5
+        },
+        {
+            "code": 24611934,
+            "page": 14,
+            "pcOffset": 772986,
+            "pcLength": 231340,
+            "mobileOffset": 551754,
+            "mobileLength": 160124,
+            "parts": 3
+        },
+        {
+            "code": 25109950,
+            "page": 14,
+            "pcOffset": 1004326,
+            "pcLength": 196890,
+            "mobileOffset": 711878,
+            "mobileLength": 144346,
+            "parts": 4
+        },
+        {
+            "code": 25655502,
+            "page": 14,
+            "pcOffset": 1201216,
+            "pcLength": 231570,
+            "mobileOffset": 856224,
+            "mobileLength": 160706,
+            "parts": 4
+        },
+        {
+            "code": 25833572,
+            "page": 14,
+            "pcOffset": 1432786,
+            "pcLength": 249416,
+            "mobileOffset": 1016930,
+            "mobileLength": 180296,
+            "parts": 11
+        },
+        {
+            "code": 25882881,
+            "page": 14,
+            "pcOffset": 1682202,
+            "pcLength": 238032,
+            "mobileOffset": 1197226,
+            "mobileLength": 166816,
+            "parts": 3
+        },
+        {
+            "code": 25955164,
+            "page": 14,
+            "pcOffset": 1920234,
+            "pcLength": 200116,
+            "mobileOffset": 1364042,
+            "mobileLength": 131764,
+            "parts": 6
+        },
+        {
+            "code": 26202165,
+            "page": 14,
+            "pcOffset": 2120350,
+            "pcLength": 209960,
+            "mobileOffset": 1495806,
+            "mobileLength": 139448,
+            "parts": 5
+        },
+        {
+            "code": 26302522,
+            "page": 14,
+            "pcOffset": 2330310,
+            "pcLength": 141764,
+            "mobileOffset": 1635254,
+            "mobileLength": 107108,
+            "parts": 11
+        },
+        {
+            "code": 26378150,
+            "page": 15,
+            "pcOffset": 20,
+            "pcLength": 250796,
+            "mobileOffset": 20,
+            "mobileLength": 178892,
+            "parts": 2
+        },
+        {
+            "code": 26932788,
+            "page": 15,
+            "pcOffset": 250816,
+            "pcLength": 239040,
+            "mobileOffset": 178912,
+            "mobileLength": 167824,
+            "parts": 3
+        },
+        {
+            "code": 27054370,
+            "page": 15,
+            "pcOffset": 489856,
+            "pcLength": 216244,
+            "mobileOffset": 346736,
+            "mobileLength": 145716,
+            "parts": 4
+        },
+        {
+            "code": 27094595,
+            "page": 15,
+            "pcOffset": 706100,
+            "pcLength": 171500,
+            "mobileOffset": 492452,
+            "mobileLength": 109964,
+            "parts": 4
+        },
+        {
+            "code": 28003512,
+            "page": 15,
+            "pcOffset": 877600,
+            "pcLength": 240768,
+            "mobileOffset": 602416,
+            "mobileLength": 169552,
+            "parts": 3
+        },
+        {
+            "code": 28279543,
+            "page": 15,
+            "pcOffset": 1118368,
+            "pcLength": 186684,
+            "mobileOffset": 771968,
+            "mobileLength": 142780,
+            "parts": 4
+        },
+        {
+            "code": 28450915,
+            "page": 15,
+            "pcOffset": 1305052,
+            "pcLength": 219524,
+            "mobileOffset": 914748,
+            "mobileLength": 157300,
+            "parts": 3
+        },
+        {
+            "code": 28470714,
+            "page": 15,
+            "pcOffset": 1524576,
+            "pcLength": 224010,
+            "mobileOffset": 1072048,
+            "mobileLength": 152794,
+            "parts": 3
+        },
+        {
+            "code": 28546905,
+            "page": 15,
+            "pcOffset": 1748586,
+            "pcLength": 232026,
+            "mobileOffset": 1224842,
+            "mobileLength": 160810,
+            "parts": 3
+        },
+        {
+            "code": 28563545,
+            "page": 15,
+            "pcOffset": 1980612,
+            "pcLength": 246192,
+            "mobileOffset": 1385652,
+            "mobileLength": 174288,
+            "parts": 2
+        },
+        {
+            "code": 28593363,
+            "page": 15,
+            "pcOffset": 2226804,
+            "pcLength": 206616,
+            "mobileOffset": 1559940,
+            "mobileLength": 128152,
+            "parts": 9
+        },
+        {
+            "code": 28725004,
+            "page": 15,
+            "pcOffset": 2433420,
+            "pcLength": 179376,
+            "mobileOffset": 1688092,
+            "mobileLength": 143424,
+            "parts": 1
+        },
+        {
+            "code": 28933734,
+            "page": 16,
+            "pcOffset": 20,
+            "pcLength": 160764,
+            "mobileOffset": 20,
+            "mobileLength": 88860,
+            "parts": 2
+        },
+        {
+            "code": 29155212,
+            "page": 16,
+            "pcOffset": 160784,
+            "pcLength": 211272,
+            "mobileOffset": 88880,
+            "mobileLength": 144728,
+            "parts": 7
+        },
+        {
+            "code": 29172562,
+            "page": 16,
+            "pcOffset": 372056,
+            "pcLength": 158680,
+            "mobileOffset": 233608,
+            "mobileLength": 122728,
+            "parts": 1
+        },
+        {
+            "code": 29380133,
+            "page": 16,
+            "pcOffset": 530736,
+            "pcLength": 238540,
+            "mobileOffset": 356336,
+            "mobileLength": 167676,
+            "parts": 6
+        },
+        {
+            "code": 29402771,
+            "page": 16,
+            "pcOffset": 769276,
+            "pcLength": 211388,
+            "mobileOffset": 524012,
+            "mobileLength": 140860,
+            "parts": 4
+        },
+        {
+            "code": 29491031,
+            "page": 16,
+            "pcOffset": 980664,
+            "pcLength": 201268,
+            "mobileOffset": 664872,
+            "mobileLength": 148372,
+            "parts": 3
+        },
+        {
+            "code": 29616941,
+            "page": 16,
+            "pcOffset": 1181932,
+            "pcLength": 216908,
+            "mobileOffset": 813244,
+            "mobileLength": 156428,
+            "parts": 7
+        },
+        {
+            "code": 29692206,
+            "page": 16,
+            "pcOffset": 1398840,
+            "pcLength": 140224,
+            "mobileOffset": 969672,
+            "mobileLength": 104272,
+            "parts": 1
+        },
+        {
+            "code": 29802344,
+            "page": 16,
+            "pcOffset": 1539064,
+            "pcLength": 194684,
+            "mobileOffset": 1073944,
+            "mobileLength": 146460,
+            "parts": 4
+        },
+        {
+            "code": 29929832,
+            "page": 16,
+            "pcOffset": 1733748,
+            "pcLength": 240996,
+            "mobileOffset": 1220404,
+            "mobileLength": 170820,
+            "parts": 6
+        },
+        {
+            "code": 29948642,
+            "page": 16,
+            "pcOffset": 1974744,
+            "pcLength": 177352,
+            "mobileOffset": 1391224,
+            "mobileLength": 124456,
+            "parts": 3
+        },
+        {
+            "code": 30090452,
+            "page": 16,
+            "pcOffset": 2152096,
+            "pcLength": 248376,
+            "mobileOffset": 1515680,
+            "mobileLength": 177848,
+            "parts": 4
+        },
+        {
+            "code": 30113682,
+            "page": 17,
+            "pcOffset": 20,
+            "pcLength": 245778,
+            "mobileOffset": 20,
+            "mobileLength": 175250,
+            "parts": 4
+        },
+        {
+            "code": 30190809,
+            "page": 17,
+            "pcOffset": 245798,
+            "pcLength": 243124,
+            "mobileOffset": 175270,
+            "mobileLength": 171220,
+            "parts": 2
+        },
+        {
+            "code": 30208479,
+            "page": 17,
+            "pcOffset": 488922,
+            "pcLength": 262128,
+            "mobileOffset": 346490,
+            "mobileLength": 192656,
+            "parts": 7
+        },
+        {
+            "code": 30243636,
+            "page": 17,
+            "pcOffset": 751050,
+            "pcLength": 193860,
+            "mobileOffset": 539146,
+            "mobileLength": 124036,
+            "parts": 6
+        },
+        {
+            "code": 30451366,
+            "page": 17,
+            "pcOffset": 944910,
+            "pcLength": 224540,
+            "mobileOffset": 663182,
+            "mobileLength": 154028,
+            "parts": 6
+        },
+        {
+            "code": 30778711,
+            "page": 17,
+            "pcOffset": 1169450,
+            "pcLength": 224208,
+            "mobileOffset": 817210,
+            "mobileLength": 163728,
+            "parts": 7
+        },
+        {
+            "code": 31122090,
+            "page": 17,
+            "pcOffset": 1393658,
+            "pcLength": 249196,
+            "mobileOffset": 980938,
+            "mobileLength": 180076,
+            "parts": 8
+        },
+        {
+            "code": 31242786,
+            "page": 17,
+            "pcOffset": 1642854,
+            "pcLength": 230962,
+            "mobileOffset": 1161014,
+            "mobileLength": 155778,
+            "parts": 7
+        },
+        {
+            "code": 31339260,
+            "page": 17,
+            "pcOffset": 1873816,
+            "pcLength": 257010,
+            "mobileOffset": 1316792,
+            "mobileLength": 187538,
+            "parts": 9
+        },
+        {
+            "code": 31560081,
+            "page": 17,
+            "pcOffset": 2130826,
+            "pcLength": 236024,
+            "mobileOffset": 1504330,
+            "mobileLength": 166200,
+            "parts": 6
+        },
+        {
+            "code": 31786629,
+            "page": 17,
+            "pcOffset": 2366850,
+            "pcLength": 220532,
+            "mobileOffset": 1670530,
+            "mobileLength": 155380,
+            "parts": 8
+        },
+        {
+            "code": 31812496,
+            "page": 17,
+            "pcOffset": 2587382,
+            "pcLength": 236662,
+            "mobileOffset": 1825910,
+            "mobileLength": 164758,
+            "parts": 2
+        },
+        {
+            "code": 31890399,
+            "page": 18,
+            "pcOffset": 20,
+            "pcLength": 157868,
+            "mobileOffset": 20,
+            "mobileLength": 106028,
+            "parts": 6
+        },
+        {
+            "code": 32012841,
+            "page": 18,
+            "pcOffset": 157888,
+            "pcLength": 122062,
+            "mobileOffset": 106048,
+            "mobileLength": 86110,
+            "parts": 1
+        },
+        {
+            "code": 32274490,
+            "page": 18,
+            "pcOffset": 279950,
+            "pcLength": 190568,
+            "mobileOffset": 192158,
+            "mobileLength": 133016,
+            "parts": 4
+        },
+        {
+            "code": 32344688,
+            "page": 18,
+            "pcOffset": 470518,
+            "pcLength": 235152,
+            "mobileOffset": 325174,
+            "mobileLength": 163936,
+            "parts": 3
+        },
+        {
+            "code": 32355828,
+            "page": 18,
+            "pcOffset": 705670,
+            "pcLength": 244668,
+            "mobileOffset": 489110,
+            "mobileLength": 175548,
+            "parts": 12
+        },
+        {
+            "code": 32452818,
+            "page": 18,
+            "pcOffset": 950338,
+            "pcLength": 236716,
+            "mobileOffset": 664658,
+            "mobileLength": 165500,
+            "parts": 3
+        },
+        {
+            "code": 32485271,
+            "page": 18,
+            "pcOffset": 1187054,
+            "pcLength": 218824,
+            "mobileOffset": 830158,
+            "mobileLength": 157992,
+            "parts": 7
+        },
+        {
+            "code": 32539892,
+            "page": 18,
+            "pcOffset": 1405878,
+            "pcLength": 207780,
+            "mobileOffset": 988150,
+            "mobileLength": 155236,
+            "parts": 5
+        },
+        {
+            "code": 32569498,
+            "page": 18,
+            "pcOffset": 1613658,
+            "pcLength": 192368,
+            "mobileOffset": 1143386,
+            "mobileLength": 130496,
+            "parts": 4
+        },
+        {
+            "code": 32751480,
+            "page": 18,
+            "pcOffset": 1806026,
+            "pcLength": 231792,
+            "mobileOffset": 1273882,
+            "mobileLength": 161280,
+            "parts": 6
+        },
+        {
+            "code": 32809211,
+            "page": 18,
+            "pcOffset": 2037818,
+            "pcLength": 248342,
+            "mobileOffset": 1435162,
+            "mobileLength": 177478,
+            "parts": 5
+        },
+        {
+            "code": 33064647,
+            "page": 18,
+            "pcOffset": 2286160,
+            "pcLength": 227704,
+            "mobileOffset": 1612640,
+            "mobileLength": 157880,
+            "parts": 9
+        },
+        {
+            "code": 33066139,
+            "page": 19,
+            "pcOffset": 20,
+            "pcLength": 195326,
+            "mobileOffset": 20,
+            "mobileLength": 124462,
+            "parts": 4
+        },
+        {
+            "code": 33178416,
+            "page": 19,
+            "pcOffset": 195346,
+            "pcLength": 189888,
+            "mobileOffset": 124482,
+            "mobileLength": 136992,
+            "parts": 3
+        },
+        {
+            "code": 33396948,
+            "page": 19,
+            "pcOffset": 385234,
+            "pcLength": 240108,
+            "mobileOffset": 261474,
+            "mobileLength": 169580,
+            "parts": 4
+        },
+        {
+            "code": 33413638,
+            "page": 19,
+            "pcOffset": 625342,
+            "pcLength": 236678,
+            "mobileOffset": 431054,
+            "mobileLength": 164774,
+            "parts": 2
+        },
+        {
+            "code": 33508719,
+            "page": 19,
+            "pcOffset": 862020,
+            "pcLength": 198812,
+            "mobileOffset": 595828,
+            "mobileLength": 127948,
+            "parts": 4
+        },
+        {
+            "code": 33691040,
+            "page": 19,
+            "pcOffset": 1060832,
+            "pcLength": 162916,
+            "mobileOffset": 723776,
+            "mobileLength": 127652,
+            "parts": 2
+        },
+        {
+            "code": 33734439,
+            "page": 19,
+            "pcOffset": 1223748,
+            "pcLength": 233100,
+            "mobileOffset": 851428,
+            "mobileLength": 163804,
+            "parts": 12
+        },
+        {
+            "code": 33878931,
+            "page": 19,
+            "pcOffset": 1456848,
+            "pcLength": 223800,
+            "mobileOffset": 1015232,
+            "mobileLength": 154680,
+            "parts": 9
+        },
+        {
+            "code": 33951077,
+            "page": 19,
+            "pcOffset": 1680648,
+            "pcLength": 232192,
+            "mobileOffset": 1169912,
+            "mobileLength": 167040,
+            "parts": 8
+        },
+        {
+            "code": 34290067,
+            "page": 19,
+            "pcOffset": 1912840,
+            "pcLength": 150424,
+            "mobileOffset": 1336952,
+            "mobileLength": 114472,
+            "parts": 1
+        },
+        {
+            "code": 34320307,
+            "page": 19,
+            "pcOffset": 2063264,
+            "pcLength": 209216,
+            "mobileOffset": 1451424,
+            "mobileLength": 138704,
+            "parts": 5
+        },
+        {
+            "code": 34442949,
+            "page": 19,
+            "pcOffset": 2272480,
+            "pcLength": 176210,
+            "mobileOffset": 1590128,
+            "mobileLength": 137330,
+            "parts": 6
+        },
+        {
+            "code": 34460851,
+            "page": 20,
+            "pcOffset": 20,
+            "pcLength": 232826,
+            "mobileOffset": 20,
+            "mobileLength": 162298,
+            "parts": 4
+        },
+        {
+            "code": 34536276,
+            "page": 20,
+            "pcOffset": 232846,
+            "pcLength": 160620,
+            "mobileOffset": 162318,
+            "mobileLength": 124668,
+            "parts": 1
+        },
+        {
+            "code": 34690519,
+            "page": 20,
+            "pcOffset": 393466,
+            "pcLength": 189424,
+            "mobileOffset": 286986,
+            "mobileLength": 118912,
+            "parts": 5
+        },
+        {
+            "code": 34743446,
+            "page": 20,
+            "pcOffset": 582890,
+            "pcLength": 212388,
+            "mobileOffset": 405898,
+            "mobileLength": 140484,
+            "parts": 2
+        },
+        {
+            "code": 35282433,
+            "page": 20,
+            "pcOffset": 795278,
+            "pcLength": 210060,
+            "mobileOffset": 546382,
+            "mobileLength": 149996,
+            "parts": 6
+        },
+        {
+            "code": 35565537,
+            "page": 20,
+            "pcOffset": 1005338,
+            "pcLength": 229844,
+            "mobileOffset": 696378,
+            "mobileLength": 160372,
+            "parts": 8
+        },
+        {
+            "code": 35712107,
+            "page": 20,
+            "pcOffset": 1235182,
+            "pcLength": 140768,
+            "mobileOffset": 856750,
+            "mobileLength": 104816,
+            "parts": 1
+        },
+        {
+            "code": 35752363,
+            "page": 20,
+            "pcOffset": 1375950,
+            "pcLength": 229436,
+            "mobileOffset": 961566,
+            "mobileLength": 158908,
+            "parts": 4
+        },
+        {
+            "code": 36039163,
+            "page": 20,
+            "pcOffset": 1605386,
+            "pcLength": 162104,
+            "mobileOffset": 1120474,
+            "mobileLength": 100408,
+            "parts": 9
+        },
+        {
+            "code": 36121917,
+            "page": 20,
+            "pcOffset": 1767490,
+            "pcLength": 131484,
+            "mobileOffset": 1220882,
+            "mobileLength": 74972,
+            "parts": 7
+        },
+        {
+            "code": 36151751,
+            "page": 20,
+            "pcOffset": 1898974,
+            "pcLength": 183660,
+            "mobileOffset": 1295854,
+            "mobileLength": 135964,
+            "parts": 10
+        },
+        {
+            "code": 36304921,
+            "page": 20,
+            "pcOffset": 2082634,
+            "pcLength": 230284,
+            "mobileOffset": 1431818,
+            "mobileLength": 158380,
+            "parts": 2
+        },
+        {
+            "code": 36821538,
+            "page": 21,
+            "pcOffset": 20,
+            "pcLength": 224628,
+            "mobileOffset": 20,
+            "mobileLength": 154452,
+            "parts": 6
+        },
+        {
+            "code": 36904469,
+            "page": 21,
+            "pcOffset": 224648,
+            "pcLength": 117804,
+            "mobileOffset": 154472,
+            "mobileLength": 91884,
+            "parts": 3
+        },
+        {
+            "code": 37160778,
+            "page": 21,
+            "pcOffset": 342452,
+            "pcLength": 229760,
+            "mobileOffset": 246356,
+            "mobileLength": 159584,
+            "parts": 5
+        },
+        {
+            "code": 37243151,
+            "page": 21,
+            "pcOffset": 572212,
+            "pcLength": 201076,
+            "mobileOffset": 405940,
+            "mobileLength": 149236,
+            "parts": 8
+        },
+        {
+            "code": 37313348,
+            "page": 21,
+            "pcOffset": 773288,
+            "pcLength": 222472,
+            "mobileOffset": 555176,
+            "mobileLength": 152472,
+            "parts": 6
+        },
+        {
+            "code": 37421579,
+            "page": 21,
+            "pcOffset": 995760,
+            "pcLength": 250616,
+            "mobileOffset": 707648,
+            "mobileLength": 180440,
+            "parts": 7
+        },
+        {
+            "code": 38033121,
+            "page": 0,
+            "pcOffset": 256492,
+            "pcLength": 238840,
+            "mobileOffset": 194092,
+            "mobileLength": 169096,
+            "parts": 12
+        },
+        {
+            "code": 38035986,
+            "page": 21,
+            "pcOffset": 1246376,
+            "pcLength": 228872,
+            "mobileOffset": 888088,
+            "mobileLength": 156968,
+            "parts": 2
+        },
+        {
+            "code": 38116136,
+            "page": 21,
+            "pcOffset": 1475248,
+            "pcLength": 259464,
+            "mobileOffset": 1045056,
+            "mobileLength": 189464,
+            "parts": 8
+        },
+        {
+            "code": 38142739,
+            "page": 21,
+            "pcOffset": 1734712,
+            "pcLength": 211036,
+            "mobileOffset": 1234520,
+            "mobileLength": 140524,
+            "parts": 5
+        },
+        {
+            "code": 38277918,
+            "page": 21,
+            "pcOffset": 1945748,
+            "pcLength": 251000,
+            "mobileOffset": 1375044,
+            "mobileLength": 180472,
+            "parts": 4
+        },
+        {
+            "code": 38289717,
+            "page": 21,
+            "pcOffset": 2196748,
+            "pcLength": 193092,
+            "mobileOffset": 1555516,
+            "mobileLength": 145220,
+            "parts": 5
+        },
+        {
+            "code": 38369349,
+            "page": 21,
+            "pcOffset": 2389840,
+            "pcLength": 213636,
+            "mobileOffset": 1700736,
+            "mobileLength": 143124,
+            "parts": 5
+        },
+        {
+            "code": 38942059,
+            "page": 22,
+            "pcOffset": 20,
+            "pcLength": 211428,
+            "mobileOffset": 20,
+            "mobileLength": 141252,
+            "parts": 5
+        },
+        {
+            "code": 38982356,
+            "page": 22,
+            "pcOffset": 211448,
+            "pcLength": 271200,
+            "mobileOffset": 141272,
+            "mobileLength": 183040,
+            "parts": 5
+        },
+        {
+            "code": 38999506,
+            "page": 22,
+            "pcOffset": 482648,
+            "pcLength": 231848,
+            "mobileOffset": 324312,
+            "mobileLength": 161320,
+            "parts": 4
+        },
+        {
+            "code": 39111158,
+            "page": 22,
+            "pcOffset": 714496,
+            "pcLength": 217842,
+            "mobileOffset": 485632,
+            "mobileLength": 146978,
+            "parts": 4
+        },
+        {
+            "code": 39175982,
+            "page": 22,
+            "pcOffset": 932338,
+            "pcLength": 224010,
+            "mobileOffset": 632610,
+            "mobileLength": 152794,
+            "parts": 3
+        },
+        {
+            "code": 39239728,
+            "page": 22,
+            "pcOffset": 1156348,
+            "pcLength": 240450,
+            "mobileOffset": 785404,
+            "mobileLength": 169586,
+            "parts": 4
+        },
+        {
+            "code": 40173854,
+            "page": 22,
+            "pcOffset": 1396798,
+            "pcLength": 248572,
+            "mobileOffset": 954990,
+            "mobileLength": 176668,
+            "parts": 2
+        },
+        {
+            "code": 40196604,
+            "page": 22,
+            "pcOffset": 1645370,
+            "pcLength": 106068,
+            "mobileOffset": 1131658,
+            "mobileLength": 71508,
+            "parts": 4
+        },
+        {
+            "code": 40200834,
+            "page": 22,
+            "pcOffset": 1751438,
+            "pcLength": 197008,
+            "mobileOffset": 1203166,
+            "mobileLength": 126480,
+            "parts": 4
+        },
+        {
+            "code": 40374923,
+            "page": 22,
+            "pcOffset": 1948446,
+            "pcLength": 211100,
+            "mobileOffset": 1329646,
+            "mobileLength": 159260,
+            "parts": 6
+        },
+        {
+            "code": 40387124,
+            "page": 22,
+            "pcOffset": 2159546,
+            "pcLength": 212892,
+            "mobileOffset": 1488906,
+            "mobileLength": 142028,
+            "parts": 5
+        },
+        {
+            "code": 40453765,
+            "page": 22,
+            "pcOffset": 2372438,
+            "pcLength": 220396,
+            "mobileOffset": 1630934,
+            "mobileLength": 153852,
+            "parts": 6
+        },
+        {
+            "code": 40575313,
+            "page": 23,
+            "pcOffset": 20,
+            "pcLength": 209836,
+            "mobileOffset": 20,
+            "mobileLength": 137932,
+            "parts": 2
+        },
+        {
+            "code": 40640057,
+            "page": 23,
+            "pcOffset": 209856,
+            "pcLength": 185592,
+            "mobileOffset": 137952,
+            "mobileLength": 115080,
+            "parts": 5
+        },
+        {
+            "code": 40826495,
+            "page": 23,
+            "pcOffset": 395448,
+            "pcLength": 148336,
+            "mobileOffset": 253032,
+            "mobileLength": 112384,
+            "parts": 1
+        },
+        {
+            "code": 41061625,
+            "page": 23,
+            "pcOffset": 543784,
+            "pcLength": 194684,
+            "mobileOffset": 365416,
+            "mobileLength": 146460,
+            "parts": 4
+        },
+        {
+            "code": 41218256,
+            "page": 23,
+            "pcOffset": 738468,
+            "pcLength": 222918,
+            "mobileOffset": 511876,
+            "mobileLength": 152390,
+            "parts": 4
+        },
+        {
+            "code": 41392891,
+            "page": 23,
+            "pcOffset": 961386,
+            "pcLength": 227588,
+            "mobileOffset": 664266,
+            "mobileLength": 161732,
+            "parts": 6
+        },
+        {
+            "code": 41396436,
+            "page": 23,
+            "pcOffset": 1188974,
+            "pcLength": 145124,
+            "mobileOffset": 825998,
+            "mobileLength": 109172,
+            "parts": 1
+        },
+        {
+            "code": 41403766,
+            "page": 23,
+            "pcOffset": 1334098,
+            "pcLength": 234856,
+            "mobileOffset": 935170,
+            "mobileLength": 163992,
+            "parts": 6
+        },
+        {
+            "code": 41422426,
+            "page": 23,
+            "pcOffset": 1568954,
+            "pcLength": 237268,
+            "mobileOffset": 1099162,
+            "mobileLength": 168148,
+            "parts": 8
+        },
+        {
+            "code": 41462083,
+            "page": 23,
+            "pcOffset": 1806222,
+            "pcLength": 188144,
+            "mobileOffset": 1267310,
+            "mobileLength": 131632,
+            "parts": 6
+        },
+        {
+            "code": 41544074,
+            "page": 23,
+            "pcOffset": 1994366,
+            "pcLength": 240908,
+            "mobileOffset": 1398942,
+            "mobileLength": 170044,
+            "parts": 4
+        },
+        {
+            "code": 41762634,
+            "page": 23,
+            "pcOffset": 2235274,
+            "pcLength": 245336,
+            "mobileOffset": 1568986,
+            "mobileLength": 179480,
+            "parts": 5
+        },
+        {
+            "code": 41949033,
+            "page": 24,
+            "pcOffset": 20,
+            "pcLength": 235930,
+            "mobileOffset": 20,
+            "mobileLength": 164714,
+            "parts": 3
+        },
+        {
+            "code": 42035044,
+            "page": 24,
+            "pcOffset": 235950,
+            "pcLength": 238368,
+            "mobileOffset": 164734,
+            "mobileLength": 166464,
+            "parts": 2
+        },
+        {
+            "code": 42364374,
+            "page": 24,
+            "pcOffset": 474318,
+            "pcLength": 241456,
+            "mobileOffset": 331198,
+            "mobileLength": 171280,
+            "parts": 6
+        },
+        {
+            "code": 42418084,
+            "page": 24,
+            "pcOffset": 715774,
+            "pcLength": 171176,
+            "mobileOffset": 502478,
+            "mobileLength": 127272,
+            "parts": 3
+        },
+        {
+            "code": 42431843,
+            "page": 24,
+            "pcOffset": 886950,
+            "pcLength": 222300,
+            "mobileOffset": 629750,
+            "mobileLength": 151788,
+            "parts": 5
+        },
+        {
+            "code": 42591472,
+            "page": 24,
+            "pcOffset": 1109250,
+            "pcLength": 226676,
+            "mobileOffset": 781538,
+            "mobileLength": 156164,
+            "parts": 8
+        },
+        {
+            "code": 42625254,
+            "page": 24,
+            "pcOffset": 1335926,
+            "pcLength": 143184,
+            "mobileOffset": 937702,
+            "mobileLength": 107232,
+            "parts": 1
+        },
+        {
+            "code": 42883273,
+            "page": 24,
+            "pcOffset": 1479110,
+            "pcLength": 162170,
+            "mobileOffset": 1044934,
+            "mobileLength": 126218,
+            "parts": 1
+        },
+        {
+            "code": 43230671,
+            "page": 24,
+            "pcOffset": 1641280,
+            "pcLength": 182288,
+            "mobileOffset": 1171152,
+            "mobileLength": 146336,
+            "parts": 1
+        },
+        {
+            "code": 43352213,
+            "page": 24,
+            "pcOffset": 1823568,
+            "pcLength": 254248,
+            "mobileOffset": 1317488,
+            "mobileLength": 175432,
+            "parts": 6
+        },
+        {
+            "code": 43500484,
+            "page": 24,
+            "pcOffset": 2077816,
+            "pcLength": 217368,
+            "mobileOffset": 1492920,
+            "mobileLength": 165176,
+            "parts": 7
+        },
+        {
+            "code": 43530283,
+            "page": 24,
+            "pcOffset": 2295184,
+            "pcLength": 186028,
+            "mobileOffset": 1658096,
+            "mobileLength": 115164,
+            "parts": 4
+        },
+        {
+            "code": 43586926,
+            "page": 25,
+            "pcOffset": 20,
+            "pcLength": 242308,
+            "mobileOffset": 20,
+            "mobileLength": 171620,
+            "parts": 9
+        },
+        {
+            "code": 43905751,
+            "page": 25,
+            "pcOffset": 242328,
+            "pcLength": 236388,
+            "mobileOffset": 171640,
+            "mobileLength": 164484,
+            "parts": 2
+        },
+        {
+            "code": 44073668,
+            "page": 25,
+            "pcOffset": 478716,
+            "pcLength": 232692,
+            "mobileOffset": 336124,
+            "mobileLength": 161476,
+            "parts": 3
+        },
+        {
+            "code": 44203504,
+            "page": 25,
+            "pcOffset": 711408,
+            "pcLength": 272232,
+            "mobileOffset": 497600,
+            "mobileLength": 208200,
+            "parts": 7
+        },
+        {
+            "code": 44287299,
+            "page": 25,
+            "pcOffset": 983640,
+            "pcLength": 236042,
+            "mobileOffset": 705800,
+            "mobileLength": 165514,
+            "parts": 4
+        },
+        {
+            "code": 44865098,
+            "page": 25,
+            "pcOffset": 1219682,
+            "pcLength": 200708,
+            "mobileOffset": 871314,
+            "mobileLength": 148164,
+            "parts": 5
+        },
+        {
+            "code": 44913552,
+            "page": 25,
+            "pcOffset": 1420390,
+            "pcLength": 257998,
+            "mobileOffset": 1019478,
+            "mobileLength": 187134,
+            "parts": 8
+        },
+        {
+            "code": 45042329,
+            "page": 25,
+            "pcOffset": 1678388,
+            "pcLength": 210144,
+            "mobileOffset": 1206612,
+            "mobileLength": 139632,
+            "parts": 5
+        },
+        {
+            "code": 45121025,
+            "page": 25,
+            "pcOffset": 1888532,
+            "pcLength": 239622,
+            "mobileOffset": 1346244,
+            "mobileLength": 169110,
+            "parts": 5
+        },
+        {
+            "code": 45231178,
+            "page": 25,
+            "pcOffset": 2128154,
+            "pcLength": 222032,
+            "mobileOffset": 1515354,
+            "mobileLength": 151504,
+            "parts": 4
+        },
+        {
+            "code": 45425051,
+            "page": 25,
+            "pcOffset": 2350186,
+            "pcLength": 278260,
+            "mobileOffset": 1666858,
+            "mobileLength": 204468,
+            "parts": 11
+        },
+        {
+            "code": 45547649,
+            "page": 25,
+            "pcOffset": 2628446,
+            "pcLength": 246780,
+            "mobileOffset": 1871326,
+            "mobileLength": 181628,
+            "parts": 9
+        },
+        {
+            "code": 45909477,
+            "page": 26,
+            "pcOffset": 20,
+            "pcLength": 237248,
+            "mobileOffset": 20,
+            "mobileLength": 165344,
+            "parts": 2
+        },
+        {
+            "code": 46247516,
+            "page": 26,
+            "pcOffset": 237268,
+            "pcLength": 229344,
+            "mobileOffset": 165364,
+            "mobileLength": 159520,
+            "parts": 10
+        },
+        {
+            "code": 46457856,
+            "page": 26,
+            "pcOffset": 466612,
+            "pcLength": 143184,
+            "mobileOffset": 324884,
+            "mobileLength": 107232,
+            "parts": 1
+        },
+        {
+            "code": 46461247,
+            "page": 26,
+            "pcOffset": 609796,
+            "pcLength": 176086,
+            "mobileOffset": 432116,
+            "mobileLength": 114902,
+            "parts": 5
+        },
+        {
+            "code": 46474915,
+            "page": 26,
+            "pcOffset": 785882,
+            "pcLength": 225276,
+            "mobileOffset": 547018,
+            "mobileLength": 155100,
+            "parts": 5
+        },
+        {
+            "code": 46534755,
+            "page": 26,
+            "pcOffset": 1011158,
+            "pcLength": 238464,
+            "mobileOffset": 702118,
+            "mobileLength": 173136,
+            "parts": 7
+        },
+        {
+            "code": 46657337,
+            "page": 26,
+            "pcOffset": 1249622,
+            "pcLength": 222136,
+            "mobileOffset": 875254,
+            "mobileLength": 150920,
+            "parts": 3
+        },
+        {
+            "code": 46696593,
+            "page": 26,
+            "pcOffset": 1471758,
+            "pcLength": 219672,
+            "mobileOffset": 1026174,
+            "mobileLength": 147768,
+            "parts": 2
+        },
+        {
+            "code": 46700124,
+            "page": 26,
+            "pcOffset": 1691430,
+            "pcLength": 213892,
+            "mobileOffset": 1173942,
+            "mobileLength": 143380,
+            "parts": 5
+        },
+        {
+            "code": 46718686,
+            "page": 26,
+            "pcOffset": 1905322,
+            "pcLength": 221130,
+            "mobileOffset": 1317322,
+            "mobileLength": 150618,
+            "parts": 5
+        },
+        {
+            "code": 46864967,
+            "page": 26,
+            "pcOffset": 2126452,
+            "pcLength": 234876,
+            "mobileOffset": 1467940,
+            "mobileLength": 164188,
+            "parts": 6
+        },
+        {
+            "code": 46986420,
+            "page": 0,
+            "pcOffset": 495332,
+            "pcLength": 242176,
+            "mobileOffset": 363188,
+            "mobileLength": 172704,
+            "parts": 7
+        },
+        {
+            "code": 47060154,
+            "page": 26,
+            "pcOffset": 2361328,
+            "pcLength": 220648,
+            "mobileOffset": 1632128,
+            "mobileLength": 154104,
+            "parts": 4
+        },
+        {
+            "code": 47319141,
+            "page": 27,
+            "pcOffset": 20,
+            "pcLength": 179844,
+            "mobileOffset": 20,
+            "mobileLength": 143892,
+            "parts": 1
+        },
+        {
+            "code": 47695416,
+            "page": 27,
+            "pcOffset": 179864,
+            "pcLength": 236540,
+            "mobileOffset": 143912,
+            "mobileLength": 164636,
+            "parts": 2
+        },
+        {
+            "code": 47879985,
+            "page": 27,
+            "pcOffset": 416404,
+            "pcLength": 269828,
+            "mobileOffset": 308548,
+            "mobileLength": 197924,
+            "parts": 2
+        },
+        {
+            "code": 47922711,
+            "page": 27,
+            "pcOffset": 686232,
+            "pcLength": 201084,
+            "mobileOffset": 506472,
+            "mobileLength": 130556,
+            "parts": 4
+        },
+        {
+            "code": 47986555,
+            "page": 27,
+            "pcOffset": 887316,
+            "pcLength": 241488,
+            "mobileOffset": 637028,
+            "mobileLength": 170272,
+            "parts": 3
+        },
+        {
+            "code": 48109103,
+            "page": 27,
+            "pcOffset": 1128804,
+            "pcLength": 220604,
+            "mobileOffset": 807300,
+            "mobileLength": 149740,
+            "parts": 4
+        },
+        {
+            "code": 48305365,
+            "page": 27,
+            "pcOffset": 1349408,
+            "pcLength": 241640,
+            "mobileOffset": 957040,
+            "mobileLength": 169736,
+            "parts": 2
+        },
+        {
+            "code": 48365709,
+            "page": 27,
+            "pcOffset": 1591048,
+            "pcLength": 224416,
+            "mobileOffset": 1126776,
+            "mobileLength": 153200,
+            "parts": 3
+        },
+        {
+            "code": 48531733,
+            "page": 27,
+            "pcOffset": 1815464,
+            "pcLength": 221396,
+            "mobileOffset": 1279976,
+            "mobileLength": 156596,
+            "parts": 8
+        },
+        {
+            "code": 48579379,
+            "page": 27,
+            "pcOffset": 2036860,
+            "pcLength": 209644,
+            "mobileOffset": 1436572,
+            "mobileLength": 137740,
+            "parts": 2
+        },
+        {
+            "code": 48649353,
+            "page": 27,
+            "pcOffset": 2246504,
+            "pcLength": 239316,
+            "mobileOffset": 1574312,
+            "mobileLength": 168100,
+            "parts": 4
+        },
+        {
+            "code": 49127943,
+            "page": 27,
+            "pcOffset": 2485820,
+            "pcLength": 217368,
+            "mobileOffset": 1742412,
+            "mobileLength": 165176,
+            "parts": 7
+        },
+        {
+            "code": 49218300,
+            "page": 28,
+            "pcOffset": 20,
+            "pcLength": 238934,
+            "mobileOffset": 20,
+            "mobileLength": 167030,
+            "parts": 2
+        },
+        {
+            "code": 49258578,
+            "page": 28,
+            "pcOffset": 238954,
+            "pcLength": 185988,
+            "mobileOffset": 167050,
+            "mobileLength": 144948,
+            "parts": 9
+        },
+        {
+            "code": 49370026,
+            "page": 28,
+            "pcOffset": 424942,
+            "pcLength": 222560,
+            "mobileOffset": 311998,
+            "mobileLength": 154208,
+            "parts": 7
+        },
+        {
+            "code": 49417509,
+            "page": 28,
+            "pcOffset": 647502,
+            "pcLength": 192928,
+            "mobileOffset": 466206,
+            "mobileLength": 122064,
+            "parts": 4
+        },
+        {
+            "code": 49587396,
+            "page": 28,
+            "pcOffset": 840430,
+            "pcLength": 184776,
+            "mobileOffset": 588270,
+            "mobileLength": 118584,
+            "parts": 5
+        },
+        {
+            "code": 49791927,
+            "page": 28,
+            "pcOffset": 1025206,
+            "pcLength": 246476,
+            "mobileOffset": 706854,
+            "mobileLength": 176300,
+            "parts": 5
+        },
+        {
+            "code": 50005633,
+            "page": 28,
+            "pcOffset": 1271682,
+            "pcLength": 230532,
+            "mobileOffset": 883154,
+            "mobileLength": 159316,
+            "parts": 3
+        },
+        {
+            "code": 50176820,
+            "page": 28,
+            "pcOffset": 1502214,
+            "pcLength": 253100,
+            "mobileOffset": 1042470,
+            "mobileLength": 183980,
+            "parts": 13
+        },
+        {
+            "code": 50259460,
+            "page": 28,
+            "pcOffset": 1755314,
+            "pcLength": 217640,
+            "mobileOffset": 1226450,
+            "mobileLength": 146424,
+            "parts": 3
+        },
+        {
+            "code": 50705071,
+            "page": 28,
+            "pcOffset": 1972954,
+            "pcLength": 258104,
+            "mobileOffset": 1372874,
+            "mobileLength": 186200,
+            "parts": 2
+        },
+        {
+            "code": 51228280,
+            "page": 28,
+            "pcOffset": 2231058,
+            "pcLength": 149228,
+            "mobileOffset": 1559074,
+            "mobileLength": 114140,
+            "parts": 4
+        },
+        {
+            "code": 51275027,
+            "page": 28,
+            "pcOffset": 2380286,
+            "pcLength": 256692,
+            "mobileOffset": 1673214,
+            "mobileLength": 190836,
+            "parts": 6
+        },
+        {
+            "code": 51371017,
+            "page": 29,
+            "pcOffset": 20,
+            "pcLength": 236372,
+            "mobileOffset": 20,
+            "mobileLength": 166196,
+            "parts": 5
+        },
+        {
+            "code": 51828629,
+            "page": 29,
+            "pcOffset": 236392,
+            "pcLength": 231992,
+            "mobileOffset": 166216,
+            "mobileLength": 164328,
+            "parts": 7
+        },
+        {
+            "code": 52040216,
+            "page": 29,
+            "pcOffset": 468384,
+            "pcLength": 228112,
+            "mobileOffset": 330544,
+            "mobileLength": 162960,
+            "parts": 9
+        },
+        {
+            "code": 52367652,
+            "page": 29,
+            "pcOffset": 696496,
+            "pcLength": 213888,
+            "mobileOffset": 493504,
+            "mobileLength": 144064,
+            "parts": 6
+        },
+        {
+            "code": 52584282,
+            "page": 29,
+            "pcOffset": 910384,
+            "pcLength": 189196,
+            "mobileOffset": 637568,
+            "mobileLength": 140284,
+            "parts": 3
+        },
+        {
+            "code": 52675689,
+            "page": 29,
+            "pcOffset": 1099580,
+            "pcLength": 216860,
+            "mobileOffset": 777852,
+            "mobileLength": 145644,
+            "parts": 3
+        },
+        {
+            "code": 52800428,
+            "page": 29,
+            "pcOffset": 1316440,
+            "pcLength": 241932,
+            "mobileOffset": 923496,
+            "mobileLength": 170716,
+            "parts": 3
+        },
+        {
+            "code": 53153481,
+            "page": 29,
+            "pcOffset": 1558372,
+            "pcLength": 238132,
+            "mobileOffset": 1094212,
+            "mobileLength": 166228,
+            "parts": 2
+        },
+        {
+            "code": 53293545,
+            "page": 29,
+            "pcOffset": 1796504,
+            "pcLength": 209216,
+            "mobileOffset": 1260440,
+            "mobileLength": 138704,
+            "parts": 5
+        },
+        {
+            "code": 53375573,
+            "page": 29,
+            "pcOffset": 2005720,
+            "pcLength": 207646,
+            "mobileOffset": 1399144,
+            "mobileLength": 138942,
+            "parts": 5
+        },
+        {
+            "code": 53493204,
+            "page": 29,
+            "pcOffset": 2213366,
+            "pcLength": 237072,
+            "mobileOffset": 1538086,
+            "mobileLength": 166544,
+            "parts": 5
+        },
+        {
+            "code": 53581214,
+            "page": 29,
+            "pcOffset": 2450438,
+            "pcLength": 219608,
+            "mobileOffset": 1704630,
+            "mobileLength": 162392,
+            "parts": 4
+        },
+        {
+            "code": 53606874,
+            "page": 30,
+            "pcOffset": 20,
+            "pcLength": 221608,
+            "mobileOffset": 20,
+            "mobileLength": 149704,
+            "parts": 2
+        },
+        {
+            "code": 53713014,
+            "page": 30,
+            "pcOffset": 221628,
+            "pcLength": 184238,
+            "mobileOffset": 149724,
+            "mobileLength": 131694,
+            "parts": 4
+        },
+        {
+            "code": 53829412,
+            "page": 30,
+            "pcOffset": 405866,
+            "pcLength": 226168,
+            "mobileOffset": 281418,
+            "mobileLength": 155656,
+            "parts": 5
+        },
+        {
+            "code": 53830602,
+            "page": 30,
+            "pcOffset": 632034,
+            "pcLength": 217240,
+            "mobileOffset": 437074,
+            "mobileLength": 150696,
+            "parts": 5
+        },
+        {
+            "code": 53832650,
+            "page": 30,
+            "pcOffset": 849274,
+            "pcLength": 211004,
+            "mobileOffset": 587770,
+            "mobileLength": 140492,
+            "parts": 9
+        },
+        {
+            "code": 54098121,
+            "page": 30,
+            "pcOffset": 1060278,
+            "pcLength": 236488,
+            "mobileOffset": 728262,
+            "mobileLength": 165976,
+            "parts": 5
+        },
+        {
+            "code": 54541900,
+            "page": 30,
+            "pcOffset": 1296766,
+            "pcLength": 262066,
+            "mobileOffset": 894238,
+            "mobileLength": 192418,
+            "parts": 9
+        },
+        {
+            "code": 54579801,
+            "page": 30,
+            "pcOffset": 1558832,
+            "pcLength": 207252,
+            "mobileOffset": 1086656,
+            "mobileLength": 136388,
+            "parts": 4
+        },
+        {
+            "code": 54615781,
+            "page": 30,
+            "pcOffset": 1766084,
+            "pcLength": 186716,
+            "mobileOffset": 1223044,
+            "mobileLength": 134348,
+            "parts": 5
+        },
+        {
+            "code": 54622031,
+            "page": 30,
+            "pcOffset": 1952800,
+            "pcLength": 211100,
+            "mobileOffset": 1357392,
+            "mobileLength": 159260,
+            "parts": 6
+        },
+        {
+            "code": 54652250,
+            "page": 30,
+            "pcOffset": 2163900,
+            "pcLength": 201284,
+            "mobileOffset": 1516652,
+            "mobileLength": 130772,
+            "parts": 5
+        },
+        {
+            "code": 54752875,
+            "page": 30,
+            "pcOffset": 2365184,
+            "pcLength": 257344,
+            "mobileOffset": 1647424,
+            "mobileLength": 186816,
+            "parts": 4
+        },
+        {
+            "code": 54844990,
+            "page": 31,
+            "pcOffset": 20,
+            "pcLength": 240624,
+            "mobileOffset": 20,
+            "mobileLength": 169760,
+            "parts": 4
+        },
+        {
+            "code": 55014050,
+            "page": 31,
+            "pcOffset": 240644,
+            "pcLength": 209284,
+            "mobileOffset": 169780,
+            "mobileLength": 144484,
+            "parts": 8
+        },
+        {
+            "code": 55210709,
+            "page": 31,
+            "pcOffset": 449928,
+            "pcLength": 240856,
+            "mobileOffset": 314264,
+            "mobileLength": 169816,
+            "parts": 5
+        },
+        {
+            "code": 55291359,
+            "page": 31,
+            "pcOffset": 690784,
+            "pcLength": 235824,
+            "mobileOffset": 484080,
+            "mobileLength": 166000,
+            "parts": 7
+        },
+        {
+            "code": 55337339,
+            "page": 31,
+            "pcOffset": 926608,
+            "pcLength": 212134,
+            "mobileOffset": 650080,
+            "mobileLength": 147158,
+            "parts": 11
+        },
+        {
+            "code": 55444629,
+            "page": 31,
+            "pcOffset": 1138742,
+            "pcLength": 222216,
+            "mobileOffset": 797238,
+            "mobileLength": 160344,
+            "parts": 4
+        },
+        {
+            "code": 55550921,
+            "page": 31,
+            "pcOffset": 1360958,
+            "pcLength": 216402,
+            "mobileOffset": 957582,
+            "mobileLength": 147874,
+            "parts": 6
+        },
+        {
+            "code": 55567161,
+            "page": 31,
+            "pcOffset": 1577360,
+            "pcLength": 215000,
+            "mobileOffset": 1105456,
+            "mobileLength": 154520,
+            "parts": 10
+        },
+        {
+            "code": 55691901,
+            "page": 31,
+            "pcOffset": 1792360,
+            "pcLength": 220756,
+            "mobileOffset": 1259976,
+            "mobileLength": 154564,
+            "parts": 5
+        },
+        {
+            "code": 55763552,
+            "page": 31,
+            "pcOffset": 2013116,
+            "pcLength": 215000,
+            "mobileOffset": 1414540,
+            "mobileLength": 154520,
+            "parts": 10
+        },
+        {
+            "code": 55784832,
+            "page": 31,
+            "pcOffset": 2228116,
+            "pcLength": 220376,
+            "mobileOffset": 1569060,
+            "mobileLength": 149512,
+            "parts": 4
+        },
+        {
+            "code": 55875323,
+            "page": 31,
+            "pcOffset": 2448492,
+            "pcLength": 122088,
+            "mobileOffset": 1718572,
+            "mobileLength": 86136,
+            "parts": 1
+        },
+        {
+            "code": 55998462,
+            "page": 32,
+            "pcOffset": 20,
+            "pcLength": 225376,
+            "mobileOffset": 20,
+            "mobileLength": 153472,
+            "parts": 2
+        },
+        {
+            "code": 56283725,
+            "page": 32,
+            "pcOffset": 225396,
+            "pcLength": 225560,
+            "mobileOffset": 153492,
+            "mobileLength": 153656,
+            "parts": 2
+        },
+        {
+            "code": 56342351,
+            "page": 32,
+            "pcOffset": 450956,
+            "pcLength": 217056,
+            "mobileOffset": 307148,
+            "mobileLength": 146192,
+            "parts": 4
+        },
+        {
+            "code": 56369281,
+            "page": 32,
+            "pcOffset": 668012,
+            "pcLength": 243972,
+            "mobileOffset": 453340,
+            "mobileLength": 174500,
+            "parts": 10
+        },
+        {
+            "code": 56413937,
+            "page": 32,
+            "pcOffset": 911984,
+            "pcLength": 239100,
+            "mobileOffset": 627840,
+            "mobileLength": 169100,
+            "parts": 6
+        },
+        {
+            "code": 56713552,
+            "page": 32,
+            "pcOffset": 1151084,
+            "pcLength": 219304,
+            "mobileOffset": 796940,
+            "mobileLength": 148792,
+            "parts": 6
+        },
+        {
+            "code": 56789759,
+            "page": 32,
+            "pcOffset": 1370388,
+            "pcLength": 117040,
+            "mobileOffset": 945732,
+            "mobileLength": 81088,
+            "parts": 1
+        },
+        {
+            "code": 56907389,
+            "page": 32,
+            "pcOffset": 1487428,
+            "pcLength": 241130,
+            "mobileOffset": 1026820,
+            "mobileLength": 169914,
+            "parts": 3
+        },
+        {
+            "code": 57305373,
+            "page": 32,
+            "pcOffset": 1728558,
+            "pcLength": 257344,
+            "mobileOffset": 1196734,
+            "mobileLength": 186816,
+            "parts": 4
+        },
+        {
+            "code": 57405307,
+            "page": 32,
+            "pcOffset": 1985902,
+            "pcLength": 217376,
+            "mobileOffset": 1383550,
+            "mobileLength": 156544,
+            "parts": 6
+        },
+        {
+            "code": 57482479,
+            "page": 32,
+            "pcOffset": 2203278,
+            "pcLength": 251026,
+            "mobileOffset": 1540094,
+            "mobileLength": 181906,
+            "parts": 12
+        },
+        {
+            "code": 57935140,
+            "page": 32,
+            "pcOffset": 2454304,
+            "pcLength": 128272,
+            "mobileOffset": 1722000,
+            "mobileLength": 91200,
+            "parts": 5
+        },
+        {
+            "code": 58192742,
+            "page": 33,
+            "pcOffset": 20,
+            "pcLength": 237492,
+            "mobileOffset": 20,
+            "mobileLength": 165588,
+            "parts": 2
+        },
+        {
+            "code": 58314394,
+            "page": 33,
+            "pcOffset": 237512,
+            "pcLength": 248572,
+            "mobileOffset": 165608,
+            "mobileLength": 176668,
+            "parts": 2
+        },
+        {
+            "code": 58528964,
+            "page": 33,
+            "pcOffset": 486084,
+            "pcLength": 153016,
+            "mobileOffset": 342276,
+            "mobileLength": 100120,
+            "parts": 3
+        },
+        {
+            "code": 58831685,
+            "page": 33,
+            "pcOffset": 639100,
+            "pcLength": 220292,
+            "mobileOffset": 442396,
+            "mobileLength": 149428,
+            "parts": 7
+        },
+        {
+            "code": 58861941,
+            "page": 33,
+            "pcOffset": 859392,
+            "pcLength": 148108,
+            "mobileOffset": 591824,
+            "mobileLength": 112156,
+            "parts": 1
+        },
+        {
+            "code": 59036972,
+            "page": 33,
+            "pcOffset": 1007500,
+            "pcLength": 145124,
+            "mobileOffset": 703980,
+            "mobileLength": 109172,
+            "parts": 1
+        },
+        {
+            "code": 59053232,
+            "page": 33,
+            "pcOffset": 1152624,
+            "pcLength": 216342,
+            "mobileOffset": 813152,
+            "mobileLength": 145830,
+            "parts": 6
+        },
+        {
+            "code": 59383041,
+            "page": 33,
+            "pcOffset": 1368966,
+            "pcLength": 237024,
+            "mobileOffset": 958982,
+            "mobileLength": 167904,
+            "parts": 8
+        },
+        {
+            "code": 59983499,
+            "page": 33,
+            "pcOffset": 1605990,
+            "pcLength": 242164,
+            "mobileOffset": 1126886,
+            "mobileLength": 172340,
+            "parts": 6
+        },
+        {
+            "code": 60589682,
+            "page": 33,
+            "pcOffset": 1848154,
+            "pcLength": 140224,
+            "mobileOffset": 1299226,
+            "mobileLength": 104272,
+            "parts": 1
+        },
+        {
+            "code": 60694662,
+            "page": 33,
+            "pcOffset": 1988378,
+            "pcLength": 243844,
+            "mobileOffset": 1403498,
+            "mobileLength": 173668,
+            "parts": 5
+        },
+        {
+            "code": 60715406,
+            "page": 33,
+            "pcOffset": 2232222,
+            "pcLength": 194852,
+            "mobileOffset": 1577166,
+            "mobileLength": 142660,
+            "parts": 5
+        },
+        {
+            "code": 60862676,
+            "page": 34,
+            "pcOffset": 20,
+            "pcLength": 225608,
+            "mobileOffset": 20,
+            "mobileLength": 155080,
+            "parts": 4
+        },
+        {
+            "code": 61201220,
+            "page": 34,
+            "pcOffset": 225628,
+            "pcLength": 206376,
+            "mobileOffset": 155100,
+            "mobileLength": 145192,
+            "parts": 5
+        },
+        {
+            "code": 61454890,
+            "page": 34,
+            "pcOffset": 432004,
+            "pcLength": 219568,
+            "mobileOffset": 300292,
+            "mobileLength": 148704,
+            "parts": 4
+        },
+        {
+            "code": 61831093,
+            "page": 34,
+            "pcOffset": 651572,
+            "pcLength": 144196,
+            "mobileOffset": 448996,
+            "mobileLength": 108244,
+            "parts": 1
+        },
+        {
+            "code": 62193699,
+            "page": 34,
+            "pcOffset": 795768,
+            "pcLength": 218772,
+            "mobileOffset": 557240,
+            "mobileLength": 146868,
+            "parts": 2
+        },
+        {
+            "code": 62210247,
+            "page": 34,
+            "pcOffset": 1014540,
+            "pcLength": 227536,
+            "mobileOffset": 704108,
+            "mobileLength": 157360,
+            "parts": 5
+        },
+        {
+            "code": 62337487,
+            "page": 34,
+            "pcOffset": 1242076,
+            "pcLength": 175544,
+            "mobileOffset": 861468,
+            "mobileLength": 123352,
+            "parts": 5
+        },
+        {
+            "code": 62340868,
+            "page": 34,
+            "pcOffset": 1417620,
+            "pcLength": 197528,
+            "mobileOffset": 984820,
+            "mobileLength": 130984,
+            "parts": 5
+        },
+        {
+            "code": 62403074,
+            "page": 34,
+            "pcOffset": 1615148,
+            "pcLength": 201704,
+            "mobileOffset": 1115804,
+            "mobileLength": 139064,
+            "parts": 10
+        },
+        {
+            "code": 62671448,
+            "page": 34,
+            "pcOffset": 1816852,
+            "pcLength": 204364,
+            "mobileOffset": 1254868,
+            "mobileLength": 132460,
+            "parts": 2
+        },
+        {
+            "code": 62762898,
+            "page": 34,
+            "pcOffset": 2021216,
+            "pcLength": 232492,
+            "mobileOffset": 1387328,
+            "mobileLength": 163372,
+            "parts": 8
+        },
+        {
+            "code": 62793020,
+            "page": 34,
+            "pcOffset": 2253708,
+            "pcLength": 148504,
+            "mobileOffset": 1550700,
+            "mobileLength": 81960,
+            "parts": 5
+        },
+        {
+            "code": 63125616,
+            "page": 35,
+            "pcOffset": 20,
+            "pcLength": 227124,
+            "mobileOffset": 20,
+            "mobileLength": 157300,
+            "parts": 6
+        },
+        {
+            "code": 63162310,
+            "page": 35,
+            "pcOffset": 227144,
+            "pcLength": 231450,
+            "mobileOffset": 157320,
+            "mobileLength": 162330,
+            "parts": 8
+        },
+        {
+            "code": 63308047,
+            "page": 35,
+            "pcOffset": 458594,
+            "pcLength": 213232,
+            "mobileOffset": 319650,
+            "mobileLength": 156176,
+            "parts": 10
+        },
+        {
+            "code": 63432835,
+            "page": 35,
+            "pcOffset": 671826,
+            "pcLength": 181848,
+            "mobileOffset": 475826,
+            "mobileLength": 145896,
+            "parts": 1
+        },
+        {
+            "code": 63515678,
+            "page": 35,
+            "pcOffset": 853674,
+            "pcLength": 216774,
+            "mobileOffset": 621722,
+            "mobileLength": 150230,
+            "parts": 5
+        },
+        {
+            "code": 63545455,
+            "page": 35,
+            "pcOffset": 1070448,
+            "pcLength": 205052,
+            "mobileOffset": 771952,
+            "mobileLength": 148892,
+            "parts": 12
+        },
+        {
+            "code": 64154377,
+            "page": 35,
+            "pcOffset": 1275500,
+            "pcLength": 193308,
+            "mobileOffset": 920844,
+            "mobileLength": 122092,
+            "parts": 3
+        },
+        {
+            "code": 64271667,
+            "page": 35,
+            "pcOffset": 1468808,
+            "pcLength": 145356,
+            "mobileOffset": 1042936,
+            "mobileLength": 83820,
+            "parts": 4
+        },
+        {
+            "code": 64335805,
+            "page": 35,
+            "pcOffset": 1614164,
+            "pcLength": 261556,
+            "mobileOffset": 1126756,
+            "mobileLength": 191028,
+            "parts": 4
+        },
+        {
+            "code": 64501875,
+            "page": 35,
+            "pcOffset": 1875720,
+            "pcLength": 211428,
+            "mobileOffset": 1317784,
+            "mobileLength": 141252,
+            "parts": 5
+        },
+        {
+            "code": 64511793,
+            "page": 35,
+            "pcOffset": 2087148,
+            "pcLength": 216020,
+            "mobileOffset": 1459036,
+            "mobileLength": 136868,
+            "parts": 6
+        },
+        {
+            "code": 65393205,
+            "page": 35,
+            "pcOffset": 2303168,
+            "pcLength": 213360,
+            "mobileOffset": 1595904,
+            "mobileLength": 142832,
+            "parts": 4
+        },
+        {
+            "code": 65458948,
+            "page": 36,
+            "pcOffset": 20,
+            "pcLength": 230076,
+            "mobileOffset": 20,
+            "mobileLength": 160604,
+            "parts": 8
+        },
+        {
+            "code": 65570596,
+            "page": 36,
+            "pcOffset": 230096,
+            "pcLength": 220944,
+            "mobileOffset": 160624,
+            "mobileLength": 151472,
+            "parts": 8
+        },
+        {
+            "code": 65623423,
+            "page": 36,
+            "pcOffset": 451040,
+            "pcLength": 209566,
+            "mobileOffset": 312096,
+            "mobileLength": 138526,
+            "parts": 5
+        },
+        {
+            "code": 66516792,
+            "page": 36,
+            "pcOffset": 660606,
+            "pcLength": 227636,
+            "mobileOffset": 450622,
+            "mobileLength": 157460,
+            "parts": 7
+        },
+        {
+            "code": 66602787,
+            "page": 36,
+            "pcOffset": 888242,
+            "pcLength": 233246,
+            "mobileOffset": 608082,
+            "mobileLength": 161342,
+            "parts": 2
+        },
+        {
+            "code": 66672569,
+            "page": 36,
+            "pcOffset": 1121488,
+            "pcLength": 214592,
+            "mobileOffset": 769424,
+            "mobileLength": 152720,
+            "parts": 5
+        },
+        {
+            "code": 66889139,
+            "page": 36,
+            "pcOffset": 1336080,
+            "pcLength": 243530,
+            "mobileOffset": 922144,
+            "mobileLength": 173002,
+            "parts": 4
+        },
+        {
+            "code": 67494157,
+            "page": 36,
+            "pcOffset": 1579610,
+            "pcLength": 222784,
+            "mobileOffset": 1095146,
+            "mobileLength": 156592,
+            "parts": 5
+        },
+        {
+            "code": 67629977,
+            "page": 36,
+            "pcOffset": 1802394,
+            "pcLength": 128716,
+            "mobileOffset": 1251738,
+            "mobileLength": 75484,
+            "parts": 3
+        },
+        {
+            "code": 67724379,
+            "page": 36,
+            "pcOffset": 1931110,
+            "pcLength": 205460,
+            "mobileOffset": 1327222,
+            "mobileLength": 143236,
+            "parts": 3
+        },
+        {
+            "code": 67841515,
+            "page": 36,
+            "pcOffset": 2136570,
+            "pcLength": 146272,
+            "mobileOffset": 1470458,
+            "mobileLength": 111008,
+            "parts": 2
+        },
+        {
+            "code": 67959180,
+            "page": 36,
+            "pcOffset": 2282842,
+            "pcLength": 231622,
+            "mobileOffset": 1581466,
+            "mobileLength": 179430,
+            "parts": 5
+        },
+        {
+            "code": 68339286,
+            "page": 37,
+            "pcOffset": 20,
+            "pcLength": 244666,
+            "mobileOffset": 20,
+            "mobileLength": 173802,
+            "parts": 4
+        },
+        {
+            "code": 68401546,
+            "page": 37,
+            "pcOffset": 244686,
+            "pcLength": 221560,
+            "mobileOffset": 173822,
+            "mobileLength": 151032,
+            "parts": 4
+        },
+        {
+            "code": 68516705,
+            "page": 37,
+            "pcOffset": 466246,
+            "pcLength": 206102,
+            "mobileOffset": 324854,
+            "mobileLength": 140598,
+            "parts": 6
+        },
+        {
+            "code": 68658728,
+            "page": 37,
+            "pcOffset": 672348,
+            "pcLength": 222760,
+            "mobileOffset": 465452,
+            "mobileLength": 151896,
+            "parts": 5
+        },
+        {
+            "code": 68846917,
+            "page": 37,
+            "pcOffset": 895108,
+            "pcLength": 158680,
+            "mobileOffset": 617348,
+            "mobileLength": 122728,
+            "parts": 1
+        },
+        {
+            "code": 68870276,
+            "page": 37,
+            "pcOffset": 1053788,
+            "pcLength": 239368,
+            "mobileOffset": 740076,
+            "mobileLength": 168856,
+            "parts": 6
+        },
+        {
+            "code": 68928540,
+            "page": 37,
+            "pcOffset": 1293156,
+            "pcLength": 233968,
+            "mobileOffset": 908932,
+            "mobileLength": 162064,
+            "parts": 2
+        },
+        {
+            "code": 68963107,
+            "page": 37,
+            "pcOffset": 1527124,
+            "pcLength": 229628,
+            "mobileOffset": 1070996,
+            "mobileLength": 159100,
+            "parts": 4
+        },
+        {
+            "code": 69015963,
+            "page": 37,
+            "pcOffset": 1756752,
+            "pcLength": 227776,
+            "mobileOffset": 1230096,
+            "mobileLength": 157952,
+            "parts": 8
+        },
+        {
+            "code": 69123138,
+            "page": 37,
+            "pcOffset": 1984528,
+            "pcLength": 244316,
+            "mobileOffset": 1388048,
+            "mobileLength": 173100,
+            "parts": 3
+        },
+        {
+            "code": 69140098,
+            "page": 37,
+            "pcOffset": 2228844,
+            "pcLength": 237086,
+            "mobileOffset": 1561148,
+            "mobileLength": 166910,
+            "parts": 6
+        },
+        {
+            "code": 69455834,
+            "page": 37,
+            "pcOffset": 2465930,
+            "pcLength": 234428,
+            "mobileOffset": 1728058,
+            "mobileLength": 163564,
+            "parts": 4
+        },
+        {
+            "code": 69572024,
+            "page": 38,
+            "pcOffset": 20,
+            "pcLength": 178542,
+            "mobileOffset": 20,
+            "mobileLength": 116318,
+            "parts": 3
+        },
+        {
+            "code": 69669405,
+            "page": 38,
+            "pcOffset": 178562,
+            "pcLength": 206188,
+            "mobileOffset": 116338,
+            "mobileLength": 141804,
+            "parts": 6
+        },
+        {
+            "code": 69750536,
+            "page": 38,
+            "pcOffset": 384750,
+            "pcLength": 253598,
+            "mobileOffset": 258142,
+            "mobileLength": 182382,
+            "parts": 3
+        },
+        {
+            "code": 69780745,
+            "page": 38,
+            "pcOffset": 638348,
+            "pcLength": 242252,
+            "mobileOffset": 440524,
+            "mobileLength": 171724,
+            "parts": 4
+        },
+        {
+            "code": 69893315,
+            "page": 38,
+            "pcOffset": 880600,
+            "pcLength": 232832,
+            "mobileOffset": 612248,
+            "mobileLength": 160928,
+            "parts": 2
+        },
+        {
+            "code": 69992868,
+            "page": 38,
+            "pcOffset": 1113432,
+            "pcLength": 226236,
+            "mobileOffset": 773176,
+            "mobileLength": 156412,
+            "parts": 6
+        },
+        {
+            "code": 70084224,
+            "page": 38,
+            "pcOffset": 1339668,
+            "pcLength": 223774,
+            "mobileOffset": 929588,
+            "mobileLength": 152910,
+            "parts": 4
+        },
+        {
+            "code": 70138455,
+            "page": 38,
+            "pcOffset": 1563442,
+            "pcLength": 174240,
+            "mobileOffset": 1082498,
+            "mobileLength": 126368,
+            "parts": 8
+        },
+        {
+            "code": 70307656,
+            "page": 38,
+            "pcOffset": 1737682,
+            "pcLength": 163724,
+            "mobileOffset": 1208866,
+            "mobileLength": 110140,
+            "parts": 3
+        },
+        {
+            "code": 70681994,
+            "page": 38,
+            "pcOffset": 1901406,
+            "pcLength": 238376,
+            "mobileOffset": 1319006,
+            "mobileLength": 167848,
+            "parts": 4
+        },
+        {
+            "code": 70781052,
+            "page": 38,
+            "pcOffset": 2139782,
+            "pcLength": 233368,
+            "mobileOffset": 1486854,
+            "mobileLength": 162504,
+            "parts": 4
+        },
+        {
+            "code": 70797118,
+            "page": 38,
+            "pcOffset": 2373150,
+            "pcLength": 234128,
+            "mobileOffset": 1649358,
+            "mobileLength": 164656,
+            "parts": 9
+        },
+        {
+            "code": 70924884,
+            "page": 39,
+            "pcOffset": 20,
+            "pcLength": 191128,
+            "mobileOffset": 20,
+            "mobileLength": 137544,
+            "parts": 2
+        },
+        {
+            "code": 71068263,
+            "page": 39,
+            "pcOffset": 191148,
+            "pcLength": 201620,
+            "mobileOffset": 137564,
+            "mobileLength": 130756,
+            "parts": 4
+        },
+        {
+            "code": 71107816,
+            "page": 39,
+            "pcOffset": 392768,
+            "pcLength": 233624,
+            "mobileOffset": 268320,
+            "mobileLength": 162408,
+            "parts": 3
+        },
+        {
+            "code": 71280811,
+            "page": 39,
+            "pcOffset": 626392,
+            "pcLength": 227080,
+            "mobileOffset": 430728,
+            "mobileLength": 156568,
+            "parts": 5
+        },
+        {
+            "code": 71407486,
+            "page": 39,
+            "pcOffset": 853472,
+            "pcLength": 213604,
+            "mobileOffset": 587296,
+            "mobileLength": 142388,
+            "parts": 3
+        },
+        {
+            "code": 71625222,
+            "page": 39,
+            "pcOffset": 1067076,
+            "pcLength": 211676,
+            "mobileOffset": 729684,
+            "mobileLength": 141164,
+            "parts": 5
+        },
+        {
+            "code": 71746462,
+            "page": 39,
+            "pcOffset": 1278752,
+            "pcLength": 229166,
+            "mobileOffset": 870848,
+            "mobileLength": 158302,
+            "parts": 4
+        },
+        {
+            "code": 71829750,
+            "page": 39,
+            "pcOffset": 1507918,
+            "pcLength": 245208,
+            "mobileOffset": 1029150,
+            "mobileLength": 175736,
+            "parts": 10
+        },
+        {
+            "code": 71950093,
+            "page": 39,
+            "pcOffset": 1753126,
+            "pcLength": 221392,
+            "mobileOffset": 1204886,
+            "mobileLength": 149488,
+            "parts": 2
+        },
+        {
+            "code": 72053645,
+            "page": 39,
+            "pcOffset": 1974518,
+            "pcLength": 201076,
+            "mobileOffset": 1354374,
+            "mobileLength": 149236,
+            "parts": 8
+        },
+        {
+            "code": 72076281,
+            "page": 39,
+            "pcOffset": 2175594,
+            "pcLength": 164224,
+            "mobileOffset": 1503610,
+            "mobileLength": 125344,
+            "parts": 6
+        },
+        {
+            "code": 72269672,
+            "page": 39,
+            "pcOffset": 2339818,
+            "pcLength": 192748,
+            "mobileOffset": 1628954,
+            "mobileLength": 122236,
+            "parts": 6
+        },
+        {
+            "code": 72299832,
+            "page": 40,
+            "pcOffset": 20,
+            "pcLength": 246052,
+            "mobileOffset": 20,
+            "mobileLength": 175876,
+            "parts": 6
+        },
+        {
+            "code": 72520073,
+            "page": 40,
+            "pcOffset": 246072,
+            "pcLength": 229038,
+            "mobileOffset": 175896,
+            "mobileLength": 157822,
+            "parts": 3
+        },
+        {
+            "code": 72842870,
+            "page": 40,
+            "pcOffset": 475110,
+            "pcLength": 117040,
+            "mobileOffset": 333718,
+            "mobileLength": 81088,
+            "parts": 1
+        },
+        {
+            "code": 72869010,
+            "page": 40,
+            "pcOffset": 592150,
+            "pcLength": 240454,
+            "mobileOffset": 414806,
+            "mobileLength": 168550,
+            "parts": 2
+        },
+        {
+            "code": 72929454,
+            "page": 40,
+            "pcOffset": 832604,
+            "pcLength": 200152,
+            "mobileOffset": 583356,
+            "mobileLength": 139144,
+            "parts": 7
+        },
+        {
+            "code": 73051941,
+            "page": 40,
+            "pcOffset": 1032756,
+            "pcLength": 165250,
+            "mobileOffset": 722500,
+            "mobileLength": 129298,
+            "parts": 1
+        },
+        {
+            "code": 73081602,
+            "page": 40,
+            "pcOffset": 1198006,
+            "pcLength": 233980,
+            "mobileOffset": 851798,
+            "mobileLength": 162076,
+            "parts": 2
+        },
+        {
+            "code": 73481154,
+            "page": 40,
+            "pcOffset": 1431986,
+            "pcLength": 255148,
+            "mobileOffset": 1013874,
+            "mobileLength": 185676,
+            "parts": 11
+        },
+        {
+            "code": 74277583,
+            "page": 40,
+            "pcOffset": 1687134,
+            "pcLength": 214004,
+            "mobileOffset": 1199550,
+            "mobileLength": 150564,
+            "parts": 11
+        },
+        {
+            "code": 74637266,
+            "page": 40,
+            "pcOffset": 1901138,
+            "pcLength": 226464,
+            "mobileOffset": 1350114,
+            "mobileLength": 156288,
+            "parts": 7
+        },
+        {
+            "code": 74677427,
+            "page": 0,
+            "pcOffset": 737508,
+            "pcLength": 254458,
+            "mobileOffset": 535892,
+            "mobileLength": 183930,
+            "parts": 4
+        },
+        {
+            "code": 74703140,
+            "page": 40,
+            "pcOffset": 2127602,
+            "pcLength": 157988,
+            "mobileOffset": 1506402,
+            "mobileLength": 122036,
+            "parts": 1
+        },
+        {
+            "code": 75285069,
+            "page": 40,
+            "pcOffset": 2285590,
+            "pcLength": 236104,
+            "mobileOffset": 1628438,
+            "mobileLength": 169912,
+            "parts": 9
+        },
+        {
+            "code": 75356564,
+            "page": 41,
+            "pcOffset": 20,
+            "pcLength": 108044,
+            "mobileOffset": 20,
+            "mobileLength": 72092,
+            "parts": 1
+        },
+        {
+            "code": 75376965,
+            "page": 41,
+            "pcOffset": 108064,
+            "pcLength": 216890,
+            "mobileOffset": 72112,
+            "mobileLength": 146714,
+            "parts": 5
+        },
+        {
+            "code": 75390004,
+            "page": 41,
+            "pcOffset": 324954,
+            "pcLength": 176062,
+            "mobileOffset": 218826,
+            "mobileLength": 118846,
+            "parts": 4
+        },
+        {
+            "code": 75499502,
+            "page": 41,
+            "pcOffset": 501016,
+            "pcLength": 243828,
+            "mobileOffset": 337672,
+            "mobileLength": 171924,
+            "parts": 2
+        },
+        {
+            "code": 75559356,
+            "page": 41,
+            "pcOffset": 744844,
+            "pcLength": 259464,
+            "mobileOffset": 509596,
+            "mobileLength": 189464,
+            "parts": 8
+        },
+        {
+            "code": 75582395,
+            "page": 41,
+            "pcOffset": 1004308,
+            "pcLength": 140752,
+            "mobileOffset": 699060,
+            "mobileLength": 104800,
+            "parts": 1
+        },
+        {
+            "code": 75646173,
+            "page": 41,
+            "pcOffset": 1145060,
+            "pcLength": 198988,
+            "mobileOffset": 803860,
+            "mobileLength": 133132,
+            "parts": 6
+        },
+        {
+            "code": 75850803,
+            "page": 41,
+            "pcOffset": 1344048,
+            "pcLength": 229844,
+            "mobileOffset": 936992,
+            "mobileLength": 160372,
+            "parts": 8
+        },
+        {
+            "code": 76184692,
+            "page": 41,
+            "pcOffset": 1573892,
+            "pcLength": 193988,
+            "mobileOffset": 1097364,
+            "mobileLength": 122084,
+            "parts": 2
+        },
+        {
+            "code": 76211194,
+            "page": 41,
+            "pcOffset": 1767880,
+            "pcLength": 227684,
+            "mobileOffset": 1219448,
+            "mobileLength": 155780,
+            "parts": 3
+        },
+        {
+            "code": 76232340,
+            "page": 41,
+            "pcOffset": 1995564,
+            "pcLength": 229966,
+            "mobileOffset": 1375228,
+            "mobileLength": 158062,
+            "parts": 2
+        },
+        {
+            "code": 76446915,
+            "page": 41,
+            "pcOffset": 2225530,
+            "pcLength": 222876,
+            "mobileOffset": 1533290,
+            "mobileLength": 150972,
+            "parts": 2
+        },
+        {
+            "code": 76512652,
+            "page": 42,
+            "pcOffset": 20,
+            "pcLength": 152656,
+            "mobileOffset": 20,
+            "mobileLength": 133040,
+            "parts": 6
+        },
+        {
+            "code": 76634149,
+            "page": 42,
+            "pcOffset": 152676,
+            "pcLength": 153098,
+            "mobileOffset": 133060,
+            "mobileLength": 117146,
+            "parts": 1
+        },
+        {
+            "code": 76704943,
+            "page": 42,
+            "pcOffset": 305774,
+            "pcLength": 160308,
+            "mobileOffset": 250206,
+            "mobileLength": 95508,
+            "parts": 8
+        },
+        {
+            "code": 76775123,
+            "page": 42,
+            "pcOffset": 466082,
+            "pcLength": 184776,
+            "mobileOffset": 345714,
+            "mobileLength": 118584,
+            "parts": 5
+        },
+        {
+            "code": 76812113,
+            "page": 42,
+            "pcOffset": 650858,
+            "pcLength": 235092,
+            "mobileOffset": 464298,
+            "mobileLength": 164228,
+            "parts": 4
+        },
+        {
+            "code": 77207191,
+            "page": 42,
+            "pcOffset": 885950,
+            "pcLength": 238928,
+            "mobileOffset": 628526,
+            "mobileLength": 169456,
+            "parts": 8
+        },
+        {
+            "code": 77456781,
+            "page": 42,
+            "pcOffset": 1124878,
+            "pcLength": 237448,
+            "mobileOffset": 797982,
+            "mobileLength": 167272,
+            "parts": 7
+        },
+        {
+            "code": 77568553,
+            "page": 42,
+            "pcOffset": 1362326,
+            "pcLength": 237492,
+            "mobileOffset": 965254,
+            "mobileLength": 165588,
+            "parts": 2
+        },
+        {
+            "code": 77581312,
+            "page": 42,
+            "pcOffset": 1599818,
+            "pcLength": 244804,
+            "mobileOffset": 1130842,
+            "mobileLength": 172900,
+            "parts": 2
+        },
+        {
+            "code": 77603950,
+            "page": 42,
+            "pcOffset": 1844622,
+            "pcLength": 215658,
+            "mobileOffset": 1303742,
+            "mobileLength": 145146,
+            "parts": 5
+        },
+        {
+            "code": 77827521,
+            "page": 42,
+            "pcOffset": 2060280,
+            "pcLength": 181460,
+            "mobileOffset": 1448888,
+            "mobileLength": 113620,
+            "parts": 7
+        },
+        {
+            "code": 77998771,
+            "page": 42,
+            "pcOffset": 2241740,
+            "pcLength": 241124,
+            "mobileOffset": 1562508,
+            "mobileLength": 171300,
+            "parts": 6
+        },
+        {
+            "code": 78010363,
+            "page": 43,
+            "pcOffset": 20,
+            "pcLength": 237072,
+            "mobileOffset": 20,
+            "mobileLength": 166544,
+            "parts": 5
+        },
+        {
+            "code": 78402798,
+            "page": 43,
+            "pcOffset": 237092,
+            "pcLength": 177984,
+            "mobileOffset": 166564,
+            "mobileLength": 142032,
+            "parts": 1
+        },
+        {
+            "code": 78423643,
+            "page": 43,
+            "pcOffset": 415076,
+            "pcLength": 254112,
+            "mobileOffset": 308596,
+            "mobileLength": 182208,
+            "parts": 2
+        },
+        {
+            "code": 78556320,
+            "page": 43,
+            "pcOffset": 669188,
+            "pcLength": 235824,
+            "mobileOffset": 490804,
+            "mobileLength": 166000,
+            "parts": 7
+        },
+        {
+            "code": 78636495,
+            "page": 43,
+            "pcOffset": 905012,
+            "pcLength": 240764,
+            "mobileOffset": 656804,
+            "mobileLength": 171292,
+            "parts": 10
+        },
+        {
+            "code": 78780140,
+            "page": 43,
+            "pcOffset": 1145776,
+            "pcLength": 209020,
+            "mobileOffset": 828096,
+            "mobileLength": 137116,
+            "parts": 2
+        },
+        {
+            "code": 79575620,
+            "page": 43,
+            "pcOffset": 1354796,
+            "pcLength": 249436,
+            "mobileOffset": 965212,
+            "mobileLength": 179612,
+            "parts": 8
+        },
+        {
+            "code": 79629370,
+            "page": 43,
+            "pcOffset": 1604232,
+            "pcLength": 227536,
+            "mobileOffset": 1144824,
+            "mobileLength": 157360,
+            "parts": 5
+        },
+        {
+            "code": 80141480,
+            "page": 43,
+            "pcOffset": 1831768,
+            "pcLength": 225560,
+            "mobileOffset": 1302184,
+            "mobileLength": 153656,
+            "parts": 2
+        },
+        {
+            "code": 80234301,
+            "page": 43,
+            "pcOffset": 2057328,
+            "pcLength": 172232,
+            "mobileOffset": 1455840,
+            "mobileLength": 101720,
+            "parts": 5
+        },
+        {
+            "code": 80516007,
+            "page": 43,
+            "pcOffset": 2229560,
+            "pcLength": 240996,
+            "mobileOffset": 1557560,
+            "mobileLength": 170820,
+            "parts": 6
+        },
+        {
+            "code": 80600490,
+            "page": 43,
+            "pcOffset": 2470556,
+            "pcLength": 230888,
+            "mobileOffset": 1728380,
+            "mobileLength": 160376,
+            "parts": 6
+        },
+        {
+            "code": 80727036,
+            "page": 44,
+            "pcOffset": 20,
+            "pcLength": 155424,
+            "mobileOffset": 20,
+            "mobileLength": 119472,
+            "parts": 1
+        },
+        {
+            "code": 80741828,
+            "page": 44,
+            "pcOffset": 155444,
+            "pcLength": 229760,
+            "mobileOffset": 119492,
+            "mobileLength": 159584,
+            "parts": 5
+        },
+        {
+            "code": 80770678,
+            "page": 44,
+            "pcOffset": 385204,
+            "pcLength": 226236,
+            "mobileOffset": 279076,
+            "mobileLength": 156412,
+            "parts": 6
+        },
+        {
+            "code": 80813021,
+            "page": 44,
+            "pcOffset": 611440,
+            "pcLength": 184484,
+            "mobileOffset": 435488,
+            "mobileLength": 119684,
+            "parts": 8
+        },
+        {
+            "code": 81057959,
+            "page": 44,
+            "pcOffset": 795924,
+            "pcLength": 239042,
+            "mobileOffset": 555172,
+            "mobileLength": 168514,
+            "parts": 4
+        },
+        {
+            "code": 81179446,
+            "page": 44,
+            "pcOffset": 1034966,
+            "pcLength": 209220,
+            "mobileOffset": 723686,
+            "mobileLength": 137316,
+            "parts": 2
+        },
+        {
+            "code": 81386177,
+            "page": 44,
+            "pcOffset": 1244186,
+            "pcLength": 217216,
+            "mobileOffset": 861002,
+            "mobileLength": 145312,
+            "parts": 2
+        },
+        {
+            "code": 81480461,
+            "page": 44,
+            "pcOffset": 1461402,
+            "pcLength": 264030,
+            "mobileOffset": 1006314,
+            "mobileLength": 193166,
+            "parts": 4
+        },
+        {
+            "code": 81492226,
+            "page": 44,
+            "pcOffset": 1725432,
+            "pcLength": 198812,
+            "mobileOffset": 1199480,
+            "mobileLength": 127948,
+            "parts": 4
+        },
+        {
+            "code": 81563416,
+            "page": 44,
+            "pcOffset": 1924244,
+            "pcLength": 221532,
+            "mobileOffset": 1327428,
+            "mobileLength": 152060,
+            "parts": 7
+        },
+        {
+            "code": 81618817,
+            "page": 44,
+            "pcOffset": 2145776,
+            "pcLength": 214292,
+            "mobileOffset": 1479488,
+            "mobileLength": 143764,
+            "parts": 4
+        },
+        {
+            "code": 81686058,
+            "page": 44,
+            "pcOffset": 2360068,
+            "pcLength": 198988,
+            "mobileOffset": 1623252,
+            "mobileLength": 128460,
+            "parts": 4
+        },
+        {
+            "code": 81843628,
+            "page": 45,
+            "pcOffset": 20,
+            "pcLength": 138656,
+            "mobileOffset": 20,
+            "mobileLength": 102704,
+            "parts": 1
+        },
+        {
+            "code": 81863068,
+            "page": 45,
+            "pcOffset": 138676,
+            "pcLength": 211124,
+            "mobileOffset": 102724,
+            "mobileLength": 140612,
+            "parts": 9
+        },
+        {
+            "code": 82065276,
+            "page": 45,
+            "pcOffset": 349800,
+            "pcLength": 209632,
+            "mobileOffset": 243336,
+            "mobileLength": 141456,
+            "parts": 6
+        },
+        {
+            "code": 82085619,
+            "page": 45,
+            "pcOffset": 559432,
+            "pcLength": 211036,
+            "mobileOffset": 384792,
+            "mobileLength": 140524,
+            "parts": 5
+        },
+        {
+            "code": 82742611,
+            "page": 45,
+            "pcOffset": 770468,
+            "pcLength": 159224,
+            "mobileOffset": 525316,
+            "mobileLength": 123272,
+            "parts": 1
+        },
+        {
+            "code": 82818645,
+            "page": 45,
+            "pcOffset": 929692,
+            "pcLength": 193296,
+            "mobileOffset": 648588,
+            "mobileLength": 122432,
+            "parts": 4
+        },
+        {
+            "code": 83464209,
+            "page": 45,
+            "pcOffset": 1122988,
+            "pcLength": 224540,
+            "mobileOffset": 771020,
+            "mobileLength": 154028,
+            "parts": 6
+        },
+        {
+            "code": 83678433,
+            "page": 45,
+            "pcOffset": 1347528,
+            "pcLength": 213824,
+            "mobileOffset": 925048,
+            "mobileLength": 141920,
+            "parts": 2
+        },
+        {
+            "code": 83764996,
+            "page": 45,
+            "pcOffset": 1561352,
+            "pcLength": 232156,
+            "mobileOffset": 1066968,
+            "mobileLength": 162332,
+            "parts": 11
+        },
+        {
+            "code": 83986578,
+            "page": 45,
+            "pcOffset": 1793508,
+            "pcLength": 229712,
+            "mobileOffset": 1229300,
+            "mobileLength": 169232,
+            "parts": 9
+        },
+        {
+            "code": 84103702,
+            "page": 45,
+            "pcOffset": 2023220,
+            "pcLength": 236324,
+            "mobileOffset": 1398532,
+            "mobileLength": 166500,
+            "parts": 9
+        },
+        {
+            "code": 84133008,
+            "page": 45,
+            "pcOffset": 2259544,
+            "pcLength": 189556,
+            "mobileOffset": 1565032,
+            "mobileLength": 128020,
+            "parts": 4
+        },
+        {
+            "code": 84285623,
+            "page": 46,
+            "pcOffset": 20,
+            "pcLength": 193296,
+            "mobileOffset": 20,
+            "mobileLength": 122432,
+            "parts": 4
+        },
+        {
+            "code": 84686841,
+            "page": 46,
+            "pcOffset": 193316,
+            "pcLength": 153554,
+            "mobileOffset": 122452,
+            "mobileLength": 117602,
+            "parts": 1
+        },
+        {
+            "code": 84794011,
+            "page": 46,
+            "pcOffset": 346870,
+            "pcLength": 224696,
+            "mobileOffset": 240054,
+            "mobileLength": 154168,
+            "parts": 4
+        },
+        {
+            "code": 84926738,
+            "page": 46,
+            "pcOffset": 571566,
+            "pcLength": 203356,
+            "mobileOffset": 394222,
+            "mobileLength": 131452,
+            "parts": 2
+        },
+        {
+            "code": 84990171,
+            "page": 46,
+            "pcOffset": 774922,
+            "pcLength": 183256,
+            "mobileOffset": 525674,
+            "mobileLength": 112744,
+            "parts": 5
+        },
+        {
+            "code": 85309439,
+            "page": 46,
+            "pcOffset": 958178,
+            "pcLength": 220236,
+            "mobileOffset": 638418,
+            "mobileLength": 148332,
+            "parts": 2
+        },
+        {
+            "code": 85326399,
+            "page": 46,
+            "pcOffset": 1178414,
+            "pcLength": 159580,
+            "mobileOffset": 786750,
+            "mobileLength": 123628,
+            "parts": 1
+        },
+        {
+            "code": 85639257,
+            "page": 46,
+            "pcOffset": 1337994,
+            "pcLength": 232328,
+            "mobileOffset": 910378,
+            "mobileLength": 162504,
+            "parts": 7
+        },
+        {
+            "code": 85705804,
+            "page": 46,
+            "pcOffset": 1570322,
+            "pcLength": 180232,
+            "mobileOffset": 1072882,
+            "mobileLength": 127000,
+            "parts": 3
+        },
+        {
+            "code": 86088138,
+            "page": 46,
+            "pcOffset": 1750554,
+            "pcLength": 155332,
+            "mobileOffset": 1199882,
+            "mobileLength": 119380,
+            "parts": 1
+        },
+        {
+            "code": 86100785,
+            "page": 46,
+            "pcOffset": 1905886,
+            "pcLength": 106892,
+            "mobileOffset": 1319262,
+            "mobileLength": 65148,
+            "parts": 5
+        },
+        {
+            "code": 86164529,
+            "page": 46,
+            "pcOffset": 2012778,
+            "pcLength": 225716,
+            "mobileOffset": 1384410,
+            "mobileLength": 155204,
+            "parts": 6
+        },
+        {
+            "code": 86325596,
+            "page": 47,
+            "pcOffset": 20,
+            "pcLength": 228614,
+            "mobileOffset": 20,
+            "mobileLength": 157750,
+            "parts": 4
+        },
+        {
+            "code": 86421986,
+            "page": 47,
+            "pcOffset": 228634,
+            "pcLength": 209020,
+            "mobileOffset": 157770,
+            "mobileLength": 137116,
+            "parts": 2
+        },
+        {
+            "code": 87322377,
+            "page": 47,
+            "pcOffset": 437654,
+            "pcLength": 254050,
+            "mobileOffset": 294886,
+            "mobileLength": 183538,
+            "parts": 5
+        },
+        {
+            "code": 87557188,
+            "page": 47,
+            "pcOffset": 691704,
+            "pcLength": 243476,
+            "mobileOffset": 478424,
+            "mobileLength": 172612,
+            "parts": 5
+        },
+        {
+            "code": 87564352,
+            "page": 47,
+            "pcOffset": 935180,
+            "pcLength": 228760,
+            "mobileOffset": 651036,
+            "mobileLength": 158248,
+            "parts": 7
+        },
+        {
+            "code": 87756343,
+            "page": 47,
+            "pcOffset": 1163940,
+            "pcLength": 138656,
+            "mobileOffset": 809284,
+            "mobileLength": 102704,
+            "parts": 1
+        },
+        {
+            "code": 87796900,
+            "page": 47,
+            "pcOffset": 1302596,
+            "pcLength": 217376,
+            "mobileOffset": 911988,
+            "mobileLength": 156544,
+            "parts": 6
+        },
+        {
+            "code": 88435542,
+            "page": 47,
+            "pcOffset": 1519972,
+            "pcLength": 214768,
+            "mobileOffset": 1068532,
+            "mobileLength": 144944,
+            "parts": 6
+        },
+        {
+            "code": 88643173,
+            "page": 47,
+            "pcOffset": 1734740,
+            "pcLength": 234856,
+            "mobileOffset": 1213476,
+            "mobileLength": 163992,
+            "parts": 6
+        },
+        {
+            "code": 88819587,
+            "page": 47,
+            "pcOffset": 1969596,
+            "pcLength": 144710,
+            "mobileOffset": 1377468,
+            "mobileLength": 108758,
+            "parts": 1
+        },
+        {
+            "code": 88979991,
+            "page": 47,
+            "pcOffset": 2114306,
+            "pcLength": 166600,
+            "mobileOffset": 1486226,
+            "mobileLength": 121064,
+            "parts": 8
+        },
+        {
+            "code": 89091579,
+            "page": 47,
+            "pcOffset": 2280906,
+            "pcLength": 219524,
+            "mobileOffset": 1607290,
+            "mobileLength": 157300,
+            "parts": 3
+        },
+        {
+            "code": 89112729,
+            "page": 48,
+            "pcOffset": 20,
+            "pcLength": 191248,
+            "mobileOffset": 20,
+            "mobileLength": 155296,
+            "parts": 1
+        },
+        {
+            "code": 89272878,
+            "page": 48,
+            "pcOffset": 191268,
+            "pcLength": 240366,
+            "mobileOffset": 155316,
+            "mobileLength": 170542,
+            "parts": 7
+        },
+        {
+            "code": 89494469,
+            "page": 48,
+            "pcOffset": 431634,
+            "pcLength": 195604,
+            "mobileOffset": 325858,
+            "mobileLength": 141604,
+            "parts": 10
+        },
+        {
+            "code": 89558090,
+            "page": 48,
+            "pcOffset": 627238,
+            "pcLength": 234430,
+            "mobileOffset": 467462,
+            "mobileLength": 163566,
+            "parts": 4
+        },
+        {
+            "code": 89631139,
+            "page": 0,
+            "pcOffset": 991966,
+            "pcLength": 251548,
+            "mobileOffset": 719822,
+            "mobileLength": 181020,
+            "parts": 4
+        },
+        {
+            "code": 89832901,
+            "page": 48,
+            "pcOffset": 861668,
+            "pcLength": 193092,
+            "mobileOffset": 631028,
+            "mobileLength": 145220,
+            "parts": 5
+        },
+        {
+            "code": 89904598,
+            "page": 48,
+            "pcOffset": 1054760,
+            "pcLength": 152656,
+            "mobileOffset": 776248,
+            "mobileLength": 133040,
+            "parts": 6
+        },
+        {
+            "code": 89987208,
+            "page": 48,
+            "pcOffset": 1207416,
+            "pcLength": 235630,
+            "mobileOffset": 909288,
+            "mobileLength": 165102,
+            "parts": 4
+        },
+        {
+            "code": 90020065,
+            "page": 48,
+            "pcOffset": 1443046,
+            "pcLength": 197740,
+            "mobileOffset": 1074390,
+            "mobileLength": 145900,
+            "parts": 11
+        },
+        {
+            "code": 90357090,
+            "page": 48,
+            "pcOffset": 1640786,
+            "pcLength": 224944,
+            "mobileOffset": 1220290,
+            "mobileLength": 154080,
+            "parts": 5
+        },
+        {
+            "code": 90660762,
+            "page": 48,
+            "pcOffset": 1865730,
+            "pcLength": 226950,
+            "mobileOffset": 1374370,
+            "mobileLength": 156422,
+            "parts": 4
+        },
+        {
+            "code": 90844184,
+            "page": 48,
+            "pcOffset": 2092680,
+            "pcLength": 251364,
+            "mobileOffset": 1530792,
+            "mobileLength": 181540,
+            "parts": 6
+        },
+        {
+            "code": 90908427,
+            "page": 48,
+            "pcOffset": 2344044,
+            "pcLength": 236512,
+            "mobileOffset": 1712332,
+            "mobileLength": 164608,
+            "parts": 2
+        },
+        {
+            "code": 90963488,
+            "page": 49,
+            "pcOffset": 20,
+            "pcLength": 207656,
+            "mobileOffset": 20,
+            "mobileLength": 135752,
+            "parts": 2
+        },
+        {
+            "code": 91152256,
+            "page": 49,
+            "pcOffset": 207676,
+            "pcLength": 247920,
+            "mobileOffset": 135772,
+            "mobileLength": 178096,
+            "parts": 6
+        },
+        {
+            "code": 91782219,
+            "page": 49,
+            "pcOffset": 455596,
+            "pcLength": 226496,
+            "mobileOffset": 313868,
+            "mobileLength": 156320,
+            "parts": 5
+        },
+        {
+            "code": 91842653,
+            "page": 49,
+            "pcOffset": 682092,
+            "pcLength": 233096,
+            "mobileOffset": 470188,
+            "mobileLength": 163976,
+            "parts": 8
+        },
+        {
+            "code": 91939608,
+            "page": 49,
+            "pcOffset": 915188,
+            "pcLength": 228656,
+            "mobileOffset": 634164,
+            "mobileLength": 157792,
+            "parts": 5
+        },
+        {
+            "code": 91996584,
+            "page": 49,
+            "pcOffset": 1143844,
+            "pcLength": 180252,
+            "mobileOffset": 791956,
+            "mobileLength": 127020,
+            "parts": 3
+        },
+        {
+            "code": 92391084,
+            "page": 49,
+            "pcOffset": 1324096,
+            "pcLength": 166376,
+            "mobileOffset": 918976,
+            "mobileLength": 109864,
+            "parts": 10
+        },
+        {
+            "code": 92409659,
+            "page": 49,
+            "pcOffset": 1490472,
+            "pcLength": 131848,
+            "mobileOffset": 1028840,
+            "mobileLength": 95896,
+            "parts": 1
+        },
+        {
+            "code": 92667214,
+            "page": 49,
+            "pcOffset": 1622320,
+            "pcLength": 244378,
+            "mobileOffset": 1124736,
+            "mobileLength": 175258,
+            "parts": 8
+        },
+        {
+            "code": 92731455,
+            "page": 49,
+            "pcOffset": 1866698,
+            "pcLength": 227844,
+            "mobileOffset": 1299994,
+            "mobileLength": 158964,
+            "parts": 5
+        },
+        {
+            "code": 92944626,
+            "page": 49,
+            "pcOffset": 2094542,
+            "pcLength": 188240,
+            "mobileOffset": 1458958,
+            "mobileLength": 144160,
+            "parts": 3
+        },
+        {
+            "code": 93013676,
+            "page": 49,
+            "pcOffset": 2282782,
+            "pcLength": 228772,
+            "mobileOffset": 1603118,
+            "mobileLength": 157556,
+            "parts": 3
+        },
+        {
+            "code": 93108297,
+            "page": 50,
+            "pcOffset": 20,
+            "pcLength": 143528,
+            "mobileOffset": 20,
+            "mobileLength": 107576,
+            "parts": 1
+        },
+        {
+            "code": 93221206,
+            "page": 50,
+            "pcOffset": 143548,
+            "pcLength": 243782,
+            "mobileOffset": 107596,
+            "mobileLength": 174662,
+            "parts": 13
+        },
+        {
+            "code": 93343894,
+            "page": 50,
+            "pcOffset": 387330,
+            "pcLength": 238028,
+            "mobileOffset": 282258,
+            "mobileLength": 168556,
+            "parts": 7
+        },
+        {
+            "code": 93553943,
+            "page": 50,
+            "pcOffset": 625358,
+            "pcLength": 194852,
+            "mobileOffset": 450814,
+            "mobileLength": 142660,
+            "parts": 5
+        },
+        {
+            "code": 93788854,
+            "page": 50,
+            "pcOffset": 820210,
+            "pcLength": 190568,
+            "mobileOffset": 593474,
+            "mobileLength": 133016,
+            "parts": 4
+        },
+        {
+            "code": 93889755,
+            "page": 50,
+            "pcOffset": 1010778,
+            "pcLength": 222318,
+            "mobileOffset": 726490,
+            "mobileLength": 153198,
+            "parts": 8
+        },
+        {
+            "code": 93900406,
+            "page": 50,
+            "pcOffset": 1233096,
+            "pcLength": 174792,
+            "mobileOffset": 879688,
+            "mobileLength": 114312,
+            "parts": 7
+        },
+        {
+            "code": 93920745,
+            "page": 50,
+            "pcOffset": 1407888,
+            "pcLength": 162104,
+            "mobileOffset": 994000,
+            "mobileLength": 100408,
+            "parts": 9
+        },
+        {
+            "code": 94022093,
+            "page": 50,
+            "pcOffset": 1569992,
+            "pcLength": 156576,
+            "mobileOffset": 1094408,
+            "mobileLength": 120624,
+            "parts": 1
+        },
+        {
+            "code": 94042337,
+            "page": 50,
+            "pcOffset": 1726568,
+            "pcLength": 133920,
+            "mobileOffset": 1215032,
+            "mobileLength": 97968,
+            "parts": 1
+        },
+        {
+            "code": 94119974,
+            "page": 50,
+            "pcOffset": 1860488,
+            "pcLength": 238352,
+            "mobileOffset": 1313000,
+            "mobileLength": 168528,
+            "parts": 8
+        },
+        {
+            "code": 94230224,
+            "page": 50,
+            "pcOffset": 2098840,
+            "pcLength": 218164,
+            "mobileOffset": 1481528,
+            "mobileLength": 146948,
+            "parts": 3
+        },
+        {
+            "code": 94412545,
+            "page": 51,
+            "pcOffset": 20,
+            "pcLength": 201388,
+            "mobileOffset": 20,
+            "mobileLength": 130876,
+            "parts": 5
+        },
+        {
+            "code": 94566432,
+            "page": 51,
+            "pcOffset": 201408,
+            "pcLength": 213092,
+            "mobileOffset": 130896,
+            "mobileLength": 160900,
+            "parts": 5
+        },
+        {
+            "code": 94675535,
+            "page": 51,
+            "pcOffset": 414500,
+            "pcLength": 197888,
+            "mobileOffset": 291796,
+            "mobileLength": 129008,
+            "parts": 5
+        },
+        {
+            "code": 94773007,
+            "page": 51,
+            "pcOffset": 612388,
+            "pcLength": 217732,
+            "mobileOffset": 420804,
+            "mobileLength": 145828,
+            "parts": 2
+        },
+        {
+            "code": 94905343,
+            "page": 51,
+            "pcOffset": 830120,
+            "pcLength": 251480,
+            "mobileOffset": 566632,
+            "mobileLength": 181656,
+            "parts": 6
+        },
+        {
+            "code": 95144193,
+            "page": 51,
+            "pcOffset": 1081600,
+            "pcLength": 236028,
+            "mobileOffset": 748288,
+            "mobileLength": 164124,
+            "parts": 2
+        },
+        {
+            "code": 95174353,
+            "page": 51,
+            "pcOffset": 1317628,
+            "pcLength": 181516,
+            "mobileOffset": 912412,
+            "mobileLength": 111004,
+            "parts": 5
+        },
+        {
+            "code": 95265975,
+            "page": 51,
+            "pcOffset": 1499144,
+            "pcLength": 185988,
+            "mobileOffset": 1023416,
+            "mobileLength": 144948,
+            "parts": 9
+        },
+        {
+            "code": 95288024,
+            "page": 51,
+            "pcOffset": 1685132,
+            "pcLength": 218212,
+            "mobileOffset": 1168364,
+            "mobileLength": 148388,
+            "parts": 7
+        },
+        {
+            "code": 95727991,
+            "page": 51,
+            "pcOffset": 1903344,
+            "pcLength": 243882,
+            "mobileOffset": 1316752,
+            "mobileLength": 172666,
+            "parts": 3
+        },
+        {
+            "code": 95744531,
+            "page": 51,
+            "pcOffset": 2147226,
+            "pcLength": 205504,
+            "mobileOffset": 1489418,
+            "mobileLength": 142160,
+            "parts": 9
+        },
+        {
+            "code": 95952802,
+            "page": 51,
+            "pcOffset": 2352730,
+            "pcLength": 222876,
+            "mobileOffset": 1631578,
+            "mobileLength": 165660,
+            "parts": 4
+        },
+        {
+            "code": 96643568,
+            "page": 52,
+            "pcOffset": 20,
+            "pcLength": 213514,
+            "mobileOffset": 20,
+            "mobileLength": 141610,
+            "parts": 2
+        },
+        {
+            "code": 96851799,
+            "page": 52,
+            "pcOffset": 213534,
+            "pcLength": 153356,
+            "mobileOffset": 141630,
+            "mobileLength": 100812,
+            "parts": 4
+        },
+        {
+            "code": 96967123,
+            "page": 52,
+            "pcOffset": 366890,
+            "pcLength": 229996,
+            "mobileOffset": 242442,
+            "mobileLength": 160172,
+            "parts": 10
+        },
+        {
+            "code": 96981563,
+            "page": 52,
+            "pcOffset": 596886,
+            "pcLength": 198608,
+            "mobileOffset": 402614,
+            "mobileLength": 136736,
+            "parts": 6
+        },
+        {
+            "code": 97360116,
+            "page": 52,
+            "pcOffset": 795494,
+            "pcLength": 205972,
+            "mobileOffset": 539350,
+            "mobileLength": 134068,
+            "parts": 2
+        },
+        {
+            "code": 97590747,
+            "page": 52,
+            "pcOffset": 1001466,
+            "pcLength": 225696,
+            "mobileOffset": 673418,
+            "mobileLength": 154832,
+            "parts": 5
+        },
+        {
+            "code": 97612389,
+            "page": 52,
+            "pcOffset": 1227162,
+            "pcLength": 231534,
+            "mobileOffset": 828250,
+            "mobileLength": 160318,
+            "parts": 4
+        },
+        {
+            "code": 97843505,
+            "page": 52,
+            "pcOffset": 1458696,
+            "pcLength": 214740,
+            "mobileOffset": 988568,
+            "mobileLength": 144212,
+            "parts": 4
+        },
+        {
+            "code": 97973387,
+            "page": 52,
+            "pcOffset": 1673436,
+            "pcLength": 220756,
+            "mobileOffset": 1132780,
+            "mobileLength": 154564,
+            "parts": 5
+        },
+        {
+            "code": 98049915,
+            "page": 52,
+            "pcOffset": 1894192,
+            "pcLength": 157444,
+            "mobileOffset": 1287344,
+            "mobileLength": 104900,
+            "parts": 4
+        },
+        {
+            "code": 98075147,
+            "page": 52,
+            "pcOffset": 2051636,
+            "pcLength": 176190,
+            "mobileOffset": 1392244,
+            "mobileLength": 137310,
+            "parts": 6
+        },
+        {
+            "code": 98434877,
+            "page": 52,
+            "pcOffset": 2227826,
+            "pcLength": 155288,
+            "mobileOffset": 1529554,
+            "mobileLength": 100840,
+            "parts": 9
+        },
+        {
+            "code": 98582704,
+            "page": 53,
+            "pcOffset": 20,
+            "pcLength": 171176,
+            "mobileOffset": 20,
+            "mobileLength": 127272,
+            "parts": 3
+        },
+        {
+            "code": 98818516,
+            "page": 53,
+            "pcOffset": 171196,
+            "pcLength": 214216,
+            "mobileOffset": 127292,
+            "mobileLength": 148024,
+            "parts": 7
+        },
+        {
+            "code": 98898173,
+            "page": 53,
+            "pcOffset": 385412,
+            "pcLength": 144196,
+            "mobileOffset": 275316,
+            "mobileLength": 108244,
+            "parts": 1
+        },
+        {
+            "code": 99030164,
+            "page": 53,
+            "pcOffset": 529608,
+            "pcLength": 128272,
+            "mobileOffset": 383560,
+            "mobileLength": 91200,
+            "parts": 5
+        },
+        {
+            "code": 99261403,
+            "page": 53,
+            "pcOffset": 657880,
+            "pcLength": 232290,
+            "mobileOffset": 474760,
+            "mobileLength": 171810,
+            "parts": 7
+        },
+        {
+            "code": 99426834,
+            "page": 53,
+            "pcOffset": 890170,
+            "pcLength": 227140,
+            "mobileOffset": 646570,
+            "mobileLength": 159828,
+            "parts": 12
+        },
+        {
+            "code": 99510761,
+            "page": 53,
+            "pcOffset": 1117310,
+            "pcLength": 238072,
+            "mobileOffset": 806398,
+            "mobileLength": 167208,
+            "parts": 4
+        },
+        {
+            "code": 99551425,
+            "page": 53,
+            "pcOffset": 1355382,
+            "pcLength": 204780,
+            "mobileOffset": 973606,
+            "mobileLength": 147228,
+            "parts": 4
+        },
+        {
+            "code": 99721536,
+            "page": 53,
+            "pcOffset": 1560162,
+            "pcLength": 246238,
+            "mobileOffset": 1120834,
+            "mobileLength": 175710,
+            "parts": 4
+        }
+    ]
+}
